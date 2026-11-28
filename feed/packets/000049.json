@@ -28,7 +28,7 @@
     ]
    ],
    "tree_sha256": "38c83dccb9474914589294137aed5283870393402bb187e82d3254ac6449ead7",
-   "uses": 3.9309
+   "uses": 3.0082
   },
   {
    "block_id": "L915ba1af",
@@ -53,7 +53,7 @@
     ]
    ],
    "tree_sha256": "a47c202ae79fb40749db9ed656d9912cb6819ff6790e6cbad909a647703d9df9",
-   "uses": 3.9054
+   "uses": 2.8263
   },
   {
    "block_id": "Lda56c88a",
@@ -80,7 +80,7 @@
     ]
    ],
    "tree_sha256": "56030449b1887958364397ace9ab393d7dbfddc7b48557a1ff02062bbc679144",
-   "uses": 9.5565
+   "uses": 4.7465
   },
   {
    "block_id": "Le41f5b00",
@@ -111,7 +111,7 @@
     ]
    ],
    "tree_sha256": "1ef9aa7d777db2360b92d31c7eeedbfeea87b86cbbe3f616c40a1451dc742f52",
-   "uses": 9.6139
+   "uses": 5.3264
   },
   {
    "block_id": "Lfd47622b",
@@ -141,7 +141,7 @@
     ]
    ],
    "tree_sha256": "8f2e0e2ed308f492019fab9ffe14f676f17b4c65fbc98777c1834d7d53f125c7",
-   "uses": 3.9119
+   "uses": 2.8942
   }
  ],
  "boundaries": "Tiny typed programs (<= 7 nodes). Certified on frozen rows only; not general coding.",
@@ -150,7 +150,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 179
+    "evaluations": 117
    },
    "domain": "mathematics",
    "final_correct": true,
@@ -186,6 +186,14 @@
     "world_epoch": 0
    },
    "rendered": "max(x, y)",
+   "sense": {
+    "domain": "mathematics",
+    "kind": "selection",
+    "schema": "nomad.sense.v1",
+    "sense_id": "de9d35316bc41cd9",
+    "shape": "bounded",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -288,7 +296,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 8,
+    "evaluations": 7,
     "library_used": []
    }
   },
@@ -296,7 +304,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 158
+    "evaluations": 102
    },
    "domain": "mathematics",
    "final_correct": true,
@@ -332,6 +340,14 @@
     "world_epoch": 0
    },
    "rendered": "min(x, y)",
+   "sense": {
+    "domain": "mathematics",
+    "kind": "selection",
+    "schema": "nomad.sense.v1",
+    "sense_id": "ba3a29ed69e8bd8b",
+    "shape": "bounded",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -434,7 +450,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 8,
+    "evaluations": 7,
     "library_used": []
    }
   },
@@ -442,7 +458,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 122
+    "evaluations": 77
    },
    "domain": "mathematics",
    "final_correct": true,
@@ -478,6 +494,14 @@
     "world_epoch": 0
    },
    "rendered": "mod(x, y)",
+   "sense": {
+    "domain": "mathematics",
+    "kind": "quotient",
+    "schema": "nomad.sense.v1",
+    "sense_id": "49248cc14768f182",
+    "shape": "bounded",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -580,7 +604,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 8,
+    "evaluations": 7,
     "library_used": []
    }
   },
@@ -588,7 +612,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 86
+    "evaluations": 57
    },
    "domain": "mathematics",
    "final_correct": true,
@@ -624,6 +648,14 @@
     "world_epoch": 0
    },
    "rendered": "div(x, y)",
+   "sense": {
+    "domain": "mathematics",
+    "kind": "quotient",
+    "schema": "nomad.sense.v1",
+    "sense_id": "0e1b5fe48ffc2f2e",
+    "shape": "bounded",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -726,7 +758,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 8,
+    "evaluations": 7,
     "library_used": []
    }
   },
@@ -734,7 +766,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 869
+    "evaluations": 520
    },
    "domain": "mathematics",
    "final_correct": true,
@@ -777,6 +809,14 @@
     "world_epoch": 0
    },
    "rendered": "max(sub(x, y), 0)",
+   "sense": {
+    "domain": "mathematics",
+    "kind": "piecewise",
+    "schema": "nomad.sense.v1",
+    "sense_id": "7719317e820072e3",
+    "shape": "bounded",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -879,7 +919,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 123,
+    "evaluations": 100,
     "library_used": [
      "Le41f5b00"
     ]
@@ -889,7 +929,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 9561
+    "evaluations": 3283
    },
    "domain": "mathematics",
    "final_correct": true,
@@ -936,6 +976,14 @@
     "world_epoch": 0
    },
    "rendered": "ite(sub(x, y), x, 0)",
+   "sense": {
+    "domain": "mathematics",
+    "kind": "piecewise",
+    "schema": "nomad.sense.v1",
+    "sense_id": "bf94526f68af7243",
+    "shape": "bounded",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -1038,7 +1086,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 921,
+    "evaluations": 315,
     "library_used": [
      "Le41f5b00"
     ]
@@ -1048,7 +1096,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 296
+    "evaluations": 231
    },
    "domain": "mathematics",
    "final_correct": true,
@@ -1091,6 +1139,14 @@
     "world_epoch": 0
    },
    "rendered": "add(mul(x, x), y)",
+   "sense": {
+    "domain": "mathematics",
+    "kind": "polynomial",
+    "schema": "nomad.sense.v1",
+    "sense_id": "b36205d450efb0bd",
+    "shape": "growth",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -1193,7 +1249,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 53,
+    "evaluations": 44,
     "library_used": [
      "Lfd47622b"
     ]
@@ -1203,7 +1259,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 733
+    "evaluations": 634
    },
    "domain": "mathematics",
    "final_correct": true,
@@ -1246,6 +1302,14 @@
     "world_epoch": 0
    },
    "rendered": "sub(mul(y, y), x)",
+   "sense": {
+    "domain": "mathematics",
+    "kind": "polynomial",
+    "schema": "nomad.sense.v1",
+    "sense_id": "3c23b20920672dd2",
+    "shape": "growth",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -1348,7 +1412,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 73,
+    "evaluations": 60,
     "library_used": [
      "L78674ed3"
     ]
@@ -1393,6 +1457,14 @@
     "world_epoch": 0
    },
    "rendered": "upper(srev(s))",
+   "sense": {
+    "domain": "language",
+    "kind": "reorder",
+    "schema": "nomad.sense.v1",
+    "sense_id": "d54a3c7f6ff8b2de",
+    "shape": "n/a",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -1482,7 +1554,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 191
+    "evaluations": 178
    },
    "domain": "language",
    "final_correct": true,
@@ -1524,6 +1596,14 @@
     "world_epoch": 0
    },
    "rendered": "concat(first(s), last(s))",
+   "sense": {
+    "domain": "language",
+    "kind": "reorder",
+    "schema": "nomad.sense.v1",
+    "sense_id": "05be5a3ea7a2548a",
+    "shape": "n/a",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -1605,7 +1685,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 134,
+    "evaluations": 121,
     "library_used": []
    }
   },
@@ -1613,7 +1693,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 80
+    "evaluations": 69
    },
    "domain": "language",
    "final_correct": true,
@@ -1652,6 +1732,14 @@
     "world_epoch": 0
    },
    "rendered": "lower(concat(s, s))",
+   "sense": {
+    "domain": "language",
+    "kind": "text_shaping",
+    "schema": "nomad.sense.v1",
+    "sense_id": "2009f01a457c3433",
+    "shape": "n/a",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -1743,7 +1831,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 114
+    "evaluations": 103
    },
    "domain": "language",
    "final_correct": true,
@@ -1782,6 +1870,14 @@
     "world_epoch": 0
    },
    "rendered": "strlen(concat(s, s))",
+   "sense": {
+    "domain": "language",
+    "kind": "measure",
+    "schema": "nomad.sense.v1",
+    "sense_id": "7ff0666a935c816d",
+    "shape": "n/a",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -1873,7 +1969,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 414
+    "evaluations": 361
    },
    "domain": "coding",
    "final_correct": true,
@@ -1915,6 +2011,14 @@
     "world_epoch": 0
    },
    "rendered": "sub(lmax(xs), lmin(xs))",
+   "sense": {
+    "domain": "coding",
+    "kind": "aggregation",
+    "schema": "nomad.sense.v1",
+    "sense_id": "56ed8ea1b14fb4f3",
+    "shape": "n/a",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -2036,7 +2140,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 273,
+    "evaluations": 234,
     "library_used": []
    }
   },
@@ -2079,6 +2183,14 @@
     "world_epoch": 0
    },
    "rendered": "sum(tail(xs))",
+   "sense": {
+    "domain": "coding",
+    "kind": "aggregation",
+    "schema": "nomad.sense.v1",
+    "sense_id": "56ed8ea1b14fb4f3",
+    "shape": "n/a",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -2208,7 +2320,7 @@
    "budget": 20000,
    "control": {
     "certified": true,
-    "evaluations": 113
+    "evaluations": 95
    },
    "domain": "coding",
    "final_correct": true,
@@ -2246,6 +2358,14 @@
     "world_epoch": 0
    },
    "rendered": "lmin(tail(sort(xs)))",
+   "sense": {
+    "domain": "coding",
+    "kind": "aggregation",
+    "schema": "nomad.sense.v1",
+    "sense_id": "56ed8ea1b14fb4f3",
+    "shape": "n/a",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -2412,6 +2532,14 @@
     "world_epoch": 0
    },
    "rendered": "lrev(sort(xs))",
+   "sense": {
+    "domain": "coding",
+    "kind": "ordering",
+    "schema": "nomad.sense.v1",
+    "sense_id": "369800f2a2765422",
+    "shape": "n/a",
+    "source": "features"
+   },
    "task": {
     "challenge": [
      [
@@ -2578,33 +2706,33 @@
    }
   }
  ],
- "feed_version": 1,
+ "feed_version": 49,
  "language": {
   "ast": "nomad.world DSL v1: [op, *children] | ['var', name] | ['const', value]",
   "interpreter": "nomad.world.run",
   "witness": "nomad-witness-world-v1"
  },
- "packet_sha256": "a0b475ebfef82b4997147009bd97c21119f4c3f4401360155690068e12bb98c1",
- "prev_sha256": null,
- "published": "2026-11-20T04:40:17Z",
+ "packet_sha256": "961d569a40ecd80d069303245f31a6f071b2a4fed3bfe7f3cc2c048efa9523fa",
+ "prev_sha256": "a8e07c180fc4f14b7b16f25cf9a024edbdd6af793b437faabbbed67e6401fcd7",
+ "published": "2026-11-28T15:20:58Z",
  "schema": "nomad.feed.packet.v1",
  "scores": {
   "genesis_twin": {
    "all_fail_rate": 0.0,
-   "all_pass_rate": 0.9917355371900827,
-   "both_certified_pairs_with_cost": 117,
-   "control_evaluations": 7212,
+   "all_pass_rate": 1.0,
+   "both_certified_pairs_with_cost": 10000,
+   "control_evaluations": 456485,
    "estimator": "rloo",
-   "groups": 121,
-   "informative_pairs": 1,
-   "informative_rate": 0.008264462809917356,
-   "mean_evaluations_saved": 51.64102564102564,
-   "mean_treatment_advantage": 1.0,
+   "groups": 10000,
+   "informative_pairs": 0,
+   "informative_rate": 0.0,
+   "mean_evaluations_saved": 37.6485,
+   "mean_treatment_advantage": null,
    "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage.",
-   "pairs_with_cost": 117,
-   "pass_rate": 0.9958677685950413,
-   "treatment_evaluations": 1170,
-   "treatment_over_control": 0.1622
+   "pairs_with_cost": 10000,
+   "pass_rate": 1.0,
+   "treatment_evaluations": 80000,
+   "treatment_over_control": 0.1753
   },
   "heldout": {
    "absdiff": {
@@ -2613,35 +2741,61 @@
      "evaluations": 10000
     },
     "field": {
-     "candidate": "max(sub(x, y), sub(y, x))",
+     "candidate": "ite(sub(x, y), sub(x, y), sub(y, x))",
      "certified": true,
-     "evaluations": 1656
+     "evaluations": 4300
     },
     "field_beats_control": true,
     "max_eval": 10000
    },
+   "ends_case": {
+    "cold": {
+     "certified": false,
+     "evaluations": 200
+    },
+    "field": {
+     "candidate": "concat(upper(last(s)), lower(first(s)))",
+     "certified": true,
+     "evaluations": 1
+    },
+    "field_beats_control": true,
+    "max_eval": 200
+   },
    "last_first_upper": {
     "cold": {
      "certified": true,
-     "evaluations": 358
+     "evaluations": 332
     },
     "field": {
-     "candidate": "upper(concat(last(s), first(s)))",
+     "candidate": "concat(upper(last(s)), upper(first(s)))",
      "certified": true,
-     "evaluations": 1436
+     "evaluations": 1
     },
-    "field_beats_control": false,
+    "field_beats_control": true,
     "max_eval": 5000
+   },
+   "list_gap": {
+    "cold": {
+     "certified": true,
+     "evaluations": 77
+    },
+    "field": {
+     "candidate": "sub(sum(xs), lmin(xs))",
+     "certified": true,
+     "evaluations": 1
+    },
+    "field_beats_control": true,
+    "max_eval": 200
    },
    "quartic_sum": {
     "cold": {
      "certified": false,
-     "evaluations": 9603
+     "evaluations": 8414
     },
     "field": {
      "candidate": "add(mul(mul(x, x), mul(x, x)), mul(mul(y, y), mul(y, y)))",
      "certified": true,
-     "evaluations": 63692
+     "evaluations": 90174
     },
     "field_beats_control": true,
     "max_eval": 150000
@@ -2649,48 +2803,49 @@
    "sum_minus_max": {
     "cold": {
      "certified": true,
-     "evaluations": 241
+     "evaluations": 203
     },
     "field": {
-     "candidate": "sum(tail(lrev(sort(xs))))",
+     "candidate": "sub(sum(xs), lmax(xs))",
      "certified": true,
-     "evaluations": 333
+     "evaluations": 1
     },
-    "field_beats_control": false,
+    "field_beats_control": true,
     "max_eval": 5000
    }
   },
   "note": "Copied from the live scoreboard and the last held-out probe; descriptive, not certified.",
   "world_twin": {
-   "all_fail_rate": 0.0,
-   "all_pass_rate": 1.0,
-   "both_certified_pairs_with_cost": 117,
-   "control_evaluations": 101541,
+   "all_fail_rate": 0.0211,
+   "all_pass_rate": 0.9222,
+   "both_certified_pairs_with_cost": 9222,
+   "control_evaluations": 7933919,
    "estimator": "rloo",
-   "groups": 117,
-   "informative_pairs": 0,
-   "informative_rate": 0.0,
-   "mean_evaluations_saved": 586.3162393162393,
-   "mean_treatment_advantage": null,
+   "groups": 10000,
+   "informative_pairs": 567,
+   "informative_rate": 0.0567,
+   "mean_evaluations_saved": 720.2186076772934,
+   "mean_treatment_advantage": 0.9753086419753086,
    "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage.",
-   "pairs_with_cost": 117,
-   "pass_rate": 1.0,
-   "treatment_evaluations": 32942,
-   "treatment_over_control": 0.3244
+   "pairs_with_cost": 9222,
+   "pass_rate": 0.95055,
+   "treatment_evaluations": 1292063,
+   "treatment_over_control": 0.1629
   }
  },
  "source": {
-  "commit": "c0534d1a0b5dc1d8bb1c9e496c318e7975dc0285",
-  "field_version": 39,
+  "commit": "71b3fa7dd84a1740f7fbcd965018632576b7ce71",
+  "field_version": 3460,
   "host": null,
   "repo": "jacksonjp0311-gif/NOMAD",
-  "world_witnessed": 116
+  "world_witnessed": 10146
  },
  "verification": {
   "blocks": "each block must be a subtree of a program in certified_in",
   "cli": "python -m nomad.feed verify <packet.json>",
   "control": "consumers compare blocks against their own cold control on their own tasks",
   "evidence": "re-run program on public/challenge/final rows; re-attest with WITNESS; receipt_hash must match",
-  "packet": "sha256 of canonical JSON (sorted keys, no spaces) of the packet without packet_sha256"
+  "packet": "sha256 of canonical JSON (sorted keys, no spaces) of the packet without packet_sha256",
+  "standalone": "python3 feed/nomad_feed_check.py <packet.json> --manifest feed/manifest.json (stdlib only: checks hash, chain, rows, blocks; no WITNESS re-attest)"
  }
 }
