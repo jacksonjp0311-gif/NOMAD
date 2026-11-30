@@ -1,10 +1,10 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-11-30T07:41:54Z",
+  "ts": "2026-11-30T07:59:04Z",
   "sense": {
-    "last_pair": "2026-11-30T07:32:44Z",
-    "last_world_pair": "2026-11-30T07:32:44Z",
-    "last_sleep": "2026-11-30T07:41:53Z"
+    "last_pair": "2026-11-30T07:52:01Z",
+    "last_world_pair": "2026-11-30T07:52:01Z",
+    "last_sleep": "2026-11-30T07:59:04Z"
   },
   "think": {
     "curriculum_open_levels": {
@@ -32,19 +32,19 @@
     "world_twin": {
       "estimator": "rloo",
       "groups": 128,
-      "pass_rate": 0.84375,
-      "all_pass_rate": 0.78125,
-      "all_fail_rate": 0.09375,
-      "informative_rate": 0.125,
-      "informative_pairs": 16,
-      "mean_treatment_advantage": 0.5,
-      "both_certified_pairs_with_cost": 100,
-      "mean_evaluations_saved": 1093.4,
+      "pass_rate": 0.87109375,
+      "all_pass_rate": 0.828125,
+      "all_fail_rate": 0.0859375,
+      "informative_rate": 0.0859375,
+      "informative_pairs": 11,
+      "mean_treatment_advantage": 0.45454545454545453,
+      "both_certified_pairs_with_cost": 106,
+      "mean_evaluations_saved": 1066.188679245283,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
-      "below_threshold": false,
-      "rate": 0.125,
+      "below_threshold": true,
+      "rate": 0.0859375,
       "threshold": 0.1
     }
   },
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 3685,
+    "field_version": 3687,
     "genesis_heldout": {
       "field_certified": true,
       "cold_certified": false
@@ -273,11 +273,11 @@
     ],
     "body_lease": {
       "host": "gh-46352447975",
-      "heartbeat": "2026-11-30T07:41:54Z",
-      "age_min": 0.002683033333333333,
+      "heartbeat": "2026-11-30T07:59:04Z",
+      "age_min": 0.009254950000000001,
       "alive": true,
-      "cycles": 24,
-      "cycles_per_hour": 21.7,
+      "cycles": 30,
+      "cycles_per_hour": 21.5,
       "released": false
     }
   },
