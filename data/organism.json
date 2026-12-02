@@ -1,10 +1,10 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-02T13:23:13Z",
+  "ts": "2026-12-02T13:39:16Z",
   "sense": {
-    "last_pair": "2026-12-02T13:15:10Z",
-    "last_world_pair": "2026-12-02T13:15:10Z",
-    "last_sleep": "2026-12-02T13:23:13Z"
+    "last_pair": "2026-12-02T13:24:03Z",
+    "last_world_pair": "2026-12-02T13:24:03Z",
+    "last_sleep": "2026-12-02T13:39:15Z"
   },
   "think": {
     "curriculum_open_levels": {
@@ -32,19 +32,19 @@
     "world_twin": {
       "estimator": "rloo",
       "groups": 128,
-      "pass_rate": 0.92578125,
-      "all_pass_rate": 0.8515625,
+      "pass_rate": 0.9375,
+      "all_pass_rate": 0.875,
       "all_fail_rate": 0.0,
-      "informative_rate": 0.1484375,
-      "informative_pairs": 19,
-      "mean_treatment_advantage": 0.5789473684210527,
-      "both_certified_pairs_with_cost": 109,
-      "mean_evaluations_saved": 1151.5412844036698,
+      "informative_rate": 0.125,
+      "informative_pairs": 16,
+      "mean_treatment_advantage": 0.5,
+      "both_certified_pairs_with_cost": 112,
+      "mean_evaluations_saved": 1167.0089285714287,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
       "below_threshold": false,
-      "rate": 0.1484375,
+      "rate": 0.125,
       "threshold": 0.1
     }
   },
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 3947,
+    "field_version": 3948,
     "genesis_heldout": {
       "field_certified": true,
       "cold_certified": false
@@ -275,12 +275,12 @@
     ],
     "body_lease": {
       "host": "gh-46849407296",
-      "heartbeat": "2026-12-02T13:23:13Z",
-      "age_min": 0.01310595,
-      "alive": true,
-      "cycles": 39,
-      "cycles_per_hour": 20.2,
-      "released": false
+      "heartbeat": "2026-12-02T13:39:16Z",
+      "age_min": 0.0070142166666666665,
+      "alive": false,
+      "cycles": 42,
+      "cycles_per_hour": 19.1,
+      "released": true
     }
   },
   "interlink": {
