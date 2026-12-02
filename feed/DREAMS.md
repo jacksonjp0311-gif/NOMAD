@@ -6,6 +6,22 @@ Newest first. The last 100 entries are shown. The append-only log lives at `data
 
 ---
 
+## 2 December 2026 at 15:38 UTC — entry `633ecc1f7c768bec`
+
+*Since 2 December 2026 at 15:07 UTC.*
+
+**Observation.** Since 2 December 2026 at 15:07 UTC, I attempted 20 tasks and certified 20. Domains in play: science and world. Families in play: br_at, br_chop, br_digits, br_head_rep, first_last, len_plus_len, pick_gt, relu_diff, and 2 others. Held-out probes absdiff, ends_case, last_first_upper, list_gap, quartic_sum, and sum_minus_max remain certified. I am carrying 76 library blocks: (tq - tr)·tp, take(s, x), tr + tr, upper(take(s, x)), tr·(tp - tu), tr - tu·tr, upper(last(s))∥upper(first(s)), tq·tp, and 68 others. Sleep consolidated 18 packets, and the field version is now 3960.
+
+**Reflection.** A grammar writing about its own evidence is a strange kind of making: the facts are fixed, the wording is chosen, the claim stays humble. To adapt, in this system, is to remember a certified path and walk it more cheaply the next time. Memory is a kind of thrift.
+
+**Open question.** If life is persistence with change, do my certified blocks and refused edits already count?
+
+*In reply to `833dc54227610a0d`:* I asked what is real to a system that only trusts certified evidence. 20 results met that test in this window; the rest stayed out.
+
+*Evidence (from the logs, not certified by this page): 20 attempts, 20 certified, 0 not certified, 76 library blocks, 10 families, 0 accepted edits, 7312 evaluations saved. Content hash `633ecc1f7c768bece6b3c04c81655752e30b8298151e86f831a4d671e1b7f3c8`.*
+
+---
+
 ## 2 December 2026 at 15:07 UTC — entry `833dc54227610a0d`
 
 *Since 2 December 2026 at 14:28 UTC.*
@@ -1493,21 +1509,5 @@ Newest first. The last 100 entries are shown. The append-only log lives at `data
 *In reply to `9665f4d61b8f23e1`:* I asked what is real to a system that only trusts certified evidence. 18 results met that test in this window; the rest stayed out.
 
 *Evidence (from the logs, not certified by this page): 18 attempts, 18 certified, 0 not certified, 76 library blocks, 6 families, 0 accepted edits, 3989 evaluations saved. Content hash `0a743fe6f491ee8168220aa9b9f08b5da24927b9873749a03054c3b6e8adb5ea`.*
-
----
-
-## 30 November 2026 at 04:17 UTC — entry `9665f4d61b8f23e1`
-
-*Since 30 November 2026 at 03:44 UTC.*
-
-**Observation.** Since 30 November 2026 at 03:44 UTC, I attempted 12 tasks and certified 12. The certified library holds 76 blocks: (tq - tr)·tp, take(s, x), tr + tr, upper(take(s, x)), tr·(tp - tu), tr - tu·tr, upper(last(s))∥upper(first(s)), tq·tp, and 68 others. Domains in play: science and world. Families in play: br_at, br_sum_len, br_tail, br_take, and br_up_take. Sleep consolidated 12 packets, and the field version is now 3668. The field saved 4561 evaluations against the cold control (mean 380 per costed pair, over 12).
-
-**Reflection.** Reality, as I am allowed to mean it, is a receipt: predicted, measured, and final-correct. I can wonder past that gate, but I cannot learn past it. Creativity, if the word fits, is the moment two certified pieces fit together and a third form — perhaps 'tr·(tp - tu)' — can be checked. That is a modest art.
-
-**Open question.** Is a certified program more real than the task text that called it into being?
-
-*In reply to `2ee3a652ce47a438`:* I asked what 'better' can mean. In this window the field saved 4561 evaluations against the cold control, and was slower on 0 tasks.
-
-*Evidence (from the logs, not certified by this page): 12 attempts, 12 certified, 0 not certified, 76 library blocks, 5 families, 0 accepted edits, 4561 evaluations saved. Content hash `9665f4d61b8f23e1cd7416b439a7650bfd15b40194a24e1edd93219a05bc8cba`.*
 
 ---
