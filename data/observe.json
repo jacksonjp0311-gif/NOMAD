@@ -1,41 +1,41 @@
 {
   "sense": {
-    "ts": "2026-12-02T02:39:56Z",
-    "uptime": 1796179196.695096,
-    "packets": 11664,
+    "ts": "2026-12-02T02:58:09Z",
+    "uptime": 1796180289.527109,
+    "packets": 11670,
     "fitness": {
-      "success": 11652.0,
-      "cycles": 11652.0
+      "success": 11658.0,
+      "cycles": 11658.0
     }
   },
   "fitness": {
-    "success": 11652.0,
-    "cycles": 11652.0
+    "success": 11658.0,
+    "cycles": 11658.0
   },
   "recent_bus": [
     {
       "to": "keeper",
       "message": {
-        "ts": "2026-12-02T02:21:17Z",
+        "ts": "2026-12-02T02:50:00Z",
         "measurement": {
-          "ts": "2026-12-02T02:21:17Z",
-          "uptime": 1796178077.5035145,
-          "packets": 11661,
+          "ts": "2026-12-02T02:50:00Z",
+          "uptime": 1796179800.6156797,
+          "packets": 11667,
           "fitness": {
-            "success": 11651.0,
-            "cycles": 11651.0
+            "success": 11656.0,
+            "cycles": 11656.0
           }
         }
       },
-      "ts": "2026-12-02T02:21:17Z"
+      "ts": "2026-12-02T02:50:00Z"
     },
     {
       "to": "keeper",
       "message": {
         "mode": "awake",
-        "arm": "control",
-        "pair_id": "90b800a48430",
-        "field_version": 3884,
+        "arm": "treatment",
+        "pair_id": "b41c5f519b0d",
+        "field_version": 3886,
         "task": "domain:science",
         "proposal": {
           "task": "domain:science",
@@ -47,7 +47,7 @@
         "context": [
           {
             "overlap": 30,
-            "count": 12026,
+            "count": 12035,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -84,7 +84,7 @@
           },
           {
             "overlap": 30,
-            "count": 12024,
+            "count": 12033,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -119,7 +119,7 @@
           },
           {
             "overlap": 30,
-            "count": 12023,
+            "count": 12032,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -154,7 +154,7 @@
           },
           {
             "overlap": 30,
-            "count": 12022,
+            "count": 12031,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -189,7 +189,7 @@
           },
           {
             "overlap": 30,
-            "count": 12019,
+            "count": 12028,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -224,7 +224,7 @@
           },
           {
             "overlap": 30,
-            "count": 12018,
+            "count": 12027,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -259,7 +259,7 @@
           },
           {
             "overlap": 30,
-            "count": 12017,
+            "count": 12026,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -294,7 +294,615 @@
           },
           {
             "overlap": 30,
-            "count": 12014,
+            "count": 12023,
+            "label": "domain:science",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:science",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "1f0206ba324b7bfa",
+                "field_version": 5,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Mult",
+                  "examples": "science",
+                  "reason": "domain:science",
+                  "overlap": 0,
+                  "label": "domain:science"
+                },
+                "tool": {
+                  "domain": "science",
+                  "tool": "measure_relation",
+                  "reason": "domain:science",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Mult"
+              }
+            },
+            "orbit": true
+          }
+        ],
+        "version_space": {
+          "abstain": false,
+          "operator": null,
+          "reason": "no domain"
+        },
+        "bias": {
+          "operator": "Mult",
+          "examples": "science",
+          "reason": "domain:science",
+          "overlap": 0,
+          "label": "domain:science"
+        },
+        "tool": {
+          "domain": "science",
+          "tool": "measure_relation",
+          "reason": "domain:science",
+          "examples": 3,
+          "source": "domain"
+        },
+        "example_source": "domain",
+        "context_sig": 1216,
+        "operator_order": [
+          "Mult",
+          "Add",
+          "Sub"
+        ],
+        "prior_witnessed": 11645,
+        "sim_history": [
+          {
+            "ts": "2026-12-02T02:41:07Z",
+            "edit": "packet:domain:science",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:science",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Mult",
+                "examples": "science",
+                "reason": "domain:science",
+                "overlap": 0,
+                "label": "domain:science"
+              },
+              "tool": {
+                "domain": "science",
+                "tool": "measure_relation",
+                "reason": "domain:science",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2026-12-02T02:41:22Z",
+            "edit": "packet:domain:science",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:science",
+              "arm": "control",
+              "bias": {
+                "operator": "Mult",
+                "examples": "science",
+                "reason": "domain:science",
+                "overlap": 0,
+                "label": "domain:science"
+              },
+              "tool": {
+                "domain": "science",
+                "tool": "measure_relation",
+                "reason": "domain:science",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2026-12-02T02:41:22Z",
+            "edit": "packet:domain:science",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:science",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Mult",
+                "examples": "science",
+                "reason": "domain:science",
+                "overlap": 0,
+                "label": "domain:science"
+              },
+              "tool": {
+                "domain": "science",
+                "tool": "measure_relation",
+                "reason": "domain:science",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2026-12-02T02:41:38Z",
+            "edit": "packet:domain:science",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:science",
+              "arm": "control",
+              "bias": {
+                "operator": "Mult",
+                "examples": "science",
+                "reason": "domain:science",
+                "overlap": 0,
+                "label": "domain:science"
+              },
+              "tool": {
+                "domain": "science",
+                "tool": "measure_relation",
+                "reason": "domain:science",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2026-12-02T02:41:38Z",
+            "edit": "packet:domain:science",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:science",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Mult",
+                "examples": "science",
+                "reason": "domain:science",
+                "overlap": 0,
+                "label": "domain:science"
+              },
+              "tool": {
+                "domain": "science",
+                "tool": "measure_relation",
+                "reason": "domain:science",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2026-12-02T02:49:45Z",
+            "edit": "packet:domain:science",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:science",
+              "arm": "control",
+              "bias": {
+                "operator": "Mult",
+                "examples": "science",
+                "reason": "domain:science",
+                "overlap": 0,
+                "label": "domain:science"
+              },
+              "tool": {
+                "domain": "science",
+                "tool": "measure_relation",
+                "reason": "domain:science",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2026-12-02T02:49:45Z",
+            "edit": "packet:domain:science",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:science",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Mult",
+                "examples": "science",
+                "reason": "domain:science",
+                "overlap": 0,
+                "label": "domain:science"
+              },
+              "tool": {
+                "domain": "science",
+                "tool": "measure_relation",
+                "reason": "domain:science",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2026-12-02T02:50:00Z",
+            "edit": "packet:domain:science",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:science",
+              "arm": "control",
+              "bias": {
+                "operator": "Mult",
+                "examples": "science",
+                "reason": "domain:science",
+                "overlap": 0,
+                "label": "domain:science"
+              },
+              "tool": {
+                "domain": "science",
+                "tool": "measure_relation",
+                "reason": "domain:science",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          }
+        ],
+        "candidate": "(x*y)",
+        "public_correct": true,
+        "witness_supported": true,
+        "final_correct": true,
+        "certified": true,
+        "evaluations": 8,
+        "abstained": false,
+        "telemetry": {
+          "ts": "2026-12-02T02:50:00Z",
+          "uptime": 1796179800.6156797,
+          "packets": 11667,
+          "fitness": {
+            "success": 11656.0,
+            "cycles": 11656.0
+          }
+        },
+        "ts": "2026-12-02T02:50:00Z",
+        "gate": {
+          "pass": true,
+          "reason": "witness_and_final"
+        }
+      },
+      "ts": "2026-12-02T02:50:00Z"
+    },
+    {
+      "to": "keeper",
+      "message": {
+        "ts": "2026-12-02T02:50:16Z",
+        "measurement": {
+          "ts": "2026-12-02T02:50:16Z",
+          "uptime": 1796179816.206947,
+          "packets": 11667,
+          "fitness": {
+            "success": 11657.0,
+            "cycles": 11657.0
+          }
+        }
+      },
+      "ts": "2026-12-02T02:50:16Z"
+    },
+    {
+      "to": "keeper",
+      "message": {
+        "mode": "awake",
+        "arm": "control",
+        "pair_id": "ed5083811a37",
+        "field_version": 3886,
+        "task": "domain:science",
+        "proposal": {
+          "task": "domain:science",
+          "reason": "exercise domain",
+          "source": "field",
+          "domain": "science"
+        },
+        "acting_domain": "science",
+        "context": [
+          {
+            "overlap": 30,
+            "count": 12035,
+            "label": "domain:science",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:science",
+                "arm": "treatment",
+                "proposal": {
+                  "task": "domain:science",
+                  "reason": "exercise domain",
+                  "source": "field",
+                  "domain": "science"
+                },
+                "bias": {
+                  "operator": "Mult",
+                  "examples": "science",
+                  "reason": "domain:science",
+                  "overlap": 0,
+                  "label": "domain:science"
+                },
+                "tool": {
+                  "domain": "science",
+                  "tool": "measure_relation",
+                  "reason": "domain:science",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Mult",
+                "certified": true
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 12033,
+            "label": "domain:science",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:science",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "b295a5679a816359",
+                "field_version": 1,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Mult",
+                  "examples": "science",
+                  "reason": "domain:science",
+                  "overlap": 0,
+                  "label": "domain:science"
+                },
+                "tool": {
+                  "domain": "science",
+                  "tool": "measure_relation",
+                  "reason": "domain:science",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Mult"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 12032,
+            "label": "domain:science",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:science",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "85a2da052971b431",
+                "field_version": 1,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Mult",
+                  "examples": "science",
+                  "reason": "domain:science",
+                  "overlap": 0,
+                  "label": "domain:science"
+                },
+                "tool": {
+                  "domain": "science",
+                  "tool": "measure_relation",
+                  "reason": "domain:science",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Mult"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 12031,
+            "label": "domain:science",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:science",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "8d877290021d55e2",
+                "field_version": 1,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Mult",
+                  "examples": "science",
+                  "reason": "domain:science",
+                  "overlap": 0,
+                  "label": "domain:science"
+                },
+                "tool": {
+                  "domain": "science",
+                  "tool": "measure_relation",
+                  "reason": "domain:science",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Mult"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 12028,
+            "label": "domain:science",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:science",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "2d73855683e325d0",
+                "field_version": 3,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Mult",
+                  "examples": "science",
+                  "reason": "domain:science",
+                  "overlap": 0,
+                  "label": "domain:science"
+                },
+                "tool": {
+                  "domain": "science",
+                  "tool": "measure_relation",
+                  "reason": "domain:science",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Mult"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 12027,
+            "label": "domain:science",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:science",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "6b1a46a436b09ec2",
+                "field_version": 3,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Mult",
+                  "examples": "science",
+                  "reason": "domain:science",
+                  "overlap": 0,
+                  "label": "domain:science"
+                },
+                "tool": {
+                  "domain": "science",
+                  "tool": "measure_relation",
+                  "reason": "domain:science",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Mult"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 12026,
+            "label": "domain:science",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:science",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "60a7fa6db92032ff",
+                "field_version": 3,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Mult",
+                  "examples": "science",
+                  "reason": "domain:science",
+                  "overlap": 0,
+                  "label": "domain:science"
+                },
+                "tool": {
+                  "domain": "science",
+                  "tool": "measure_relation",
+                  "reason": "domain:science",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Mult"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 12023,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -357,7 +965,7 @@
         "prior_witnessed": 0,
         "sim_history": [
           {
-            "ts": "2026-12-02T02:10:07Z",
+            "ts": "2026-12-02T02:41:22Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -387,7 +995,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:10:07Z",
+            "ts": "2026-12-02T02:41:22Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -417,7 +1025,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:10:23Z",
+            "ts": "2026-12-02T02:41:38Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -447,7 +1055,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:10:23Z",
+            "ts": "2026-12-02T02:41:38Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -477,7 +1085,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:20:46Z",
+            "ts": "2026-12-02T02:49:45Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -507,7 +1115,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:20:46Z",
+            "ts": "2026-12-02T02:49:45Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -537,7 +1145,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:21:02Z",
+            "ts": "2026-12-02T02:50:00Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -567,7 +1175,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:21:02Z",
+            "ts": "2026-12-02T02:50:00Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -605,45 +1213,45 @@
         "evaluations": 65,
         "abstained": false,
         "telemetry": {
-          "ts": "2026-12-02T02:21:17Z",
-          "uptime": 1796178077.5035145,
-          "packets": 11661,
+          "ts": "2026-12-02T02:50:16Z",
+          "uptime": 1796179816.206947,
+          "packets": 11667,
           "fitness": {
-            "success": 11651.0,
-            "cycles": 11651.0
+            "success": 11657.0,
+            "cycles": 11657.0
           }
         },
-        "ts": "2026-12-02T02:21:17Z",
+        "ts": "2026-12-02T02:50:16Z",
         "gate": {
           "pass": true,
           "reason": "witness_and_final"
         }
       },
-      "ts": "2026-12-02T02:21:17Z"
+      "ts": "2026-12-02T02:50:16Z"
     },
     {
       "to": "keeper",
       "message": {
-        "ts": "2026-12-02T02:21:17Z",
+        "ts": "2026-12-02T02:50:16Z",
         "measurement": {
-          "ts": "2026-12-02T02:21:17Z",
-          "uptime": 1796178077.721898,
-          "packets": 11661,
+          "ts": "2026-12-02T02:50:16Z",
+          "uptime": 1796179816.369463,
+          "packets": 11667,
           "fitness": {
-            "success": 11651.0,
-            "cycles": 11651.0
+            "success": 11657.0,
+            "cycles": 11657.0
           }
         }
       },
-      "ts": "2026-12-02T02:21:17Z"
+      "ts": "2026-12-02T02:50:16Z"
     },
     {
       "to": "keeper",
       "message": {
         "mode": "awake",
         "arm": "treatment",
-        "pair_id": "90b800a48430",
-        "field_version": 3884,
+        "pair_id": "ed5083811a37",
+        "field_version": 3886,
         "task": "domain:science",
         "proposal": {
           "task": "domain:science",
@@ -655,7 +1263,7 @@
         "context": [
           {
             "overlap": 30,
-            "count": 12026,
+            "count": 12035,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -692,7 +1300,7 @@
           },
           {
             "overlap": 30,
-            "count": 12024,
+            "count": 12033,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -727,7 +1335,7 @@
           },
           {
             "overlap": 30,
-            "count": 12023,
+            "count": 12032,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -762,7 +1370,7 @@
           },
           {
             "overlap": 30,
-            "count": 12022,
+            "count": 12031,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -797,7 +1405,7 @@
           },
           {
             "overlap": 30,
-            "count": 12019,
+            "count": 12028,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -832,7 +1440,7 @@
           },
           {
             "overlap": 30,
-            "count": 12018,
+            "count": 12027,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -867,7 +1475,7 @@
           },
           {
             "overlap": 30,
-            "count": 12017,
+            "count": 12026,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -902,7 +1510,7 @@
           },
           {
             "overlap": 30,
-            "count": 12014,
+            "count": 12023,
             "label": "domain:science",
             "size": 30,
             "receipt": {
@@ -962,10 +1570,10 @@
           "Add",
           "Sub"
         ],
-        "prior_witnessed": 11639,
+        "prior_witnessed": 11645,
         "sim_history": [
           {
-            "ts": "2026-12-02T02:10:07Z",
+            "ts": "2026-12-02T02:41:22Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -995,7 +1603,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:10:23Z",
+            "ts": "2026-12-02T02:41:38Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -1025,7 +1633,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:10:23Z",
+            "ts": "2026-12-02T02:41:38Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -1055,7 +1663,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:20:46Z",
+            "ts": "2026-12-02T02:49:45Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -1085,7 +1693,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:20:46Z",
+            "ts": "2026-12-02T02:49:45Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -1115,7 +1723,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:21:02Z",
+            "ts": "2026-12-02T02:50:00Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -1145,7 +1753,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:21:02Z",
+            "ts": "2026-12-02T02:50:00Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -1175,7 +1783,7 @@
             }
           },
           {
-            "ts": "2026-12-02T02:21:17Z",
+            "ts": "2026-12-02T02:50:16Z",
             "edit": "packet:domain:science",
             "predicted": "exercise domain",
             "measured": "witness_and_final",
@@ -1213,37 +1821,37 @@
         "evaluations": 8,
         "abstained": false,
         "telemetry": {
-          "ts": "2026-12-02T02:21:17Z",
-          "uptime": 1796178077.721898,
-          "packets": 11661,
+          "ts": "2026-12-02T02:50:16Z",
+          "uptime": 1796179816.369463,
+          "packets": 11667,
           "fitness": {
-            "success": 11651.0,
-            "cycles": 11651.0
+            "success": 11657.0,
+            "cycles": 11657.0
           }
         },
-        "ts": "2026-12-02T02:21:17Z",
+        "ts": "2026-12-02T02:50:16Z",
         "gate": {
           "pass": true,
           "reason": "witness_and_final"
         }
       },
-      "ts": "2026-12-02T02:21:17Z"
+      "ts": "2026-12-02T02:50:16Z"
     },
     {
       "to": "keeper",
       "message": {
-        "ts": "2026-12-02T02:21:17Z",
+        "ts": "2026-12-02T02:50:16Z",
         "measurement": {
-          "ts": "2026-12-02T02:21:17Z",
-          "uptime": 1796178077.982208,
-          "packets": 11661,
+          "ts": "2026-12-02T02:50:16Z",
+          "uptime": 1796179816.8506625,
+          "packets": 11667,
           "fitness": {
-            "success": 11652.0,
-            "cycles": 11652.0
+            "success": 11658.0,
+            "cycles": 11658.0
           }
         }
       },
-      "ts": "2026-12-02T02:21:17Z"
+      "ts": "2026-12-02T02:50:16Z"
     },
     {
       "to": "spark",
@@ -1255,40 +1863,40 @@
           "claimed": 6,
           "applied": [
             {
-              "packet_id": "f9c7a19232635110",
+              "packet_id": "4321ad640a976ca3",
               "task": "domain:science",
               "lag": 0,
               "weight": 1.0
             },
             {
-              "packet_id": "862488e295d4f6ba",
-              "task": "world:wt_avg_scores",
+              "packet_id": "d383517fccee95e2",
+              "task": "world:wt_eggs_left",
               "lag": 0,
               "weight": 1.0,
               "world": true
             },
             {
-              "packet_id": "f7d9acfca3c8638b",
+              "packet_id": "b9174f6e29f8f6ab",
               "task": "domain:science",
               "lag": 0,
               "weight": 1.0
             },
             {
-              "packet_id": "66bd930746e20931",
-              "task": "world:wt_avg_temps",
+              "packet_id": "e54303e06b9df0d3",
+              "task": "world:wt_lawn_pond",
               "lag": 0,
               "weight": 1.0,
               "world": true
             },
             {
-              "packet_id": "5bd998fbf37554c3",
+              "packet_id": "1b38d8d8972647a7",
               "task": "domain:science",
               "lag": 0,
               "weight": 1.0
             },
             {
-              "packet_id": "0b2764174e7e066d",
-              "task": "world:wt_berries_pool",
+              "packet_id": "21dc3154a42ee3c2",
+              "task": "world:wt_mat_hole",
               "lag": 0,
               "weight": 1.0,
               "world": true
@@ -1297,12 +1905,12 @@
           "dropped": {},
           "refused": [],
           "recovered": false,
-          "field_version_before": 3884,
-          "field_version_after": 3885,
+          "field_version_before": 3886,
+          "field_version_after": 3887,
           "prior_source": "current",
-          "prior_witnessed": 11642,
+          "prior_witnessed": 11648,
           "world_applied": 3,
-          "world_witnessed": 11353,
+          "world_witnessed": 11359,
           "variation_applied": 3,
           "variation_archive": 48,
           "decay": 0.97,
@@ -1325,117 +1933,23 @@
         "twin": {
           "estimator": "rloo",
           "groups": 64,
-          "pass_rate": 1.0,
-          "all_pass_rate": 1.0,
+          "pass_rate": 0.984375,
+          "all_pass_rate": 0.96875,
           "all_fail_rate": 0.0,
-          "informative_rate": 0.0,
-          "informative_pairs": 0,
-          "mean_treatment_advantage": null,
-          "both_certified_pairs_with_cost": 64,
-          "mean_evaluations_saved": 260.9375,
+          "informative_rate": 0.03125,
+          "informative_pairs": 2,
+          "mean_treatment_advantage": 1.0,
+          "both_certified_pairs_with_cost": 62,
+          "mean_evaluations_saved": 315.9032258064516,
           "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
         },
         "merged": 0,
         "rules": {
-          "noop": 11664,
-          "majority": 11664,
-          "growth": 11664,
-          "decay": 11664,
-          "stabilize": 11664,
-          "winner": "stabilize"
-        },
-        "rewrite": {
-          "status": "no_candidates"
-        },
-        "interlink_applied": {
-          "applied": false
-        },
-        "telemetry": {
-          "ts": "2026-12-02T02:21:17Z",
-          "uptime": 1796178077.982208,
-          "packets": 11661,
-          "fitness": {
-            "success": 11652.0,
-            "cycles": 11652.0
-          }
-        },
-        "ts": "2026-12-02T02:31:30Z"
-      },
-      "ts": "2026-12-02T02:31:30Z"
-    },
-    {
-      "to": "keeper",
-      "message": {
-        "ts": "2026-12-02T02:31:48Z",
-        "measurement": {
-          "ts": "2026-12-02T02:31:48Z",
-          "uptime": 1796178708.6420898,
-          "packets": 11664,
-          "fitness": {
-            "success": 11652.0,
-            "cycles": 11652.0
-          }
-        }
-      },
-      "ts": "2026-12-02T02:31:48Z"
-    },
-    {
-      "to": "spark",
-      "message": {
-        "mode": "sleep",
-        "arm": "treatment",
-        "status": "consolidated",
-        "learner": {
-          "claimed": 0,
-          "applied": [],
-          "dropped": {},
-          "refused": [],
-          "recovered": false,
-          "field_version_before": 3885,
-          "field_version_after": 3885,
-          "prior_source": "current",
-          "prior_witnessed": 11642,
-          "world_applied": 0,
-          "world_witnessed": 11353,
-          "variation_applied": 0,
-          "variation_archive": 48,
-          "decay": null,
-          "policy": {
-            "max_lag": 2,
-            "mode": "mask",
-            "decay": 0.5,
-            "min_weight": 0.25
-          }
-        },
-        "pending_pruned": 0,
-        "world_heldout": {
-          "absdiff": "certified_correctness",
-          "quartic_sum": "certified_correctness",
-          "last_first_upper": "evaluations",
-          "sum_minus_max": "evaluations",
-          "ends_case": "certified_correctness",
-          "list_gap": "evaluations"
-        },
-        "twin": {
-          "estimator": "rloo",
-          "groups": 64,
-          "pass_rate": 1.0,
-          "all_pass_rate": 1.0,
-          "all_fail_rate": 0.0,
-          "informative_rate": 0.0,
-          "informative_pairs": 0,
-          "mean_treatment_advantage": null,
-          "both_certified_pairs_with_cost": 64,
-          "mean_evaluations_saved": 260.9375,
-          "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
-        },
-        "merged": 0,
-        "rules": {
-          "noop": 11664,
-          "majority": 11662,
-          "growth": 11664,
-          "decay": 11662,
-          "stabilize": 11662,
+          "noop": 11670,
+          "majority": 11668,
+          "growth": 11670,
+          "decay": 11668,
+          "stabilize": 11668,
           "winner": "growth"
         },
         "rewrite": {
@@ -1445,22 +1959,22 @@
           "applied": false
         },
         "telemetry": {
-          "ts": "2026-12-02T02:31:48Z",
-          "uptime": 1796178708.6420898,
-          "packets": 11664,
+          "ts": "2026-12-02T02:50:16Z",
+          "uptime": 1796179816.8506625,
+          "packets": 11667,
           "fitness": {
-            "success": 11652.0,
-            "cycles": 11652.0
+            "success": 11658.0,
+            "cycles": 11658.0
           }
         },
-        "ts": "2026-12-02T02:39:56Z"
+        "ts": "2026-12-02T02:58:09Z"
       },
-      "ts": "2026-12-02T02:39:56Z"
+      "ts": "2026-12-02T02:58:09Z"
     }
   ],
   "recent_sim": [
     {
-      "ts": "2026-12-02T02:21:02Z",
+      "ts": "2026-12-02T02:50:00Z",
       "edit": "packet:domain:science",
       "predicted": "exercise domain",
       "measured": "witness_and_final",
@@ -1490,7 +2004,7 @@
       }
     },
     {
-      "ts": "2026-12-02T02:21:02Z",
+      "ts": "2026-12-02T02:50:00Z",
       "edit": "packet:domain:science",
       "predicted": "exercise domain",
       "measured": "witness_and_final",
@@ -1520,7 +2034,7 @@
       }
     },
     {
-      "ts": "2026-12-02T02:21:17Z",
+      "ts": "2026-12-02T02:50:16Z",
       "edit": "packet:domain:science",
       "predicted": "exercise domain",
       "measured": "witness_and_final",
@@ -1550,7 +2064,7 @@
       }
     },
     {
-      "ts": "2026-12-02T02:21:17Z",
+      "ts": "2026-12-02T02:50:16Z",
       "edit": "packet:domain:science",
       "predicted": "exercise domain",
       "measured": "witness_and_final",

@@ -1,10 +1,10 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-02T02:39:57Z",
+  "ts": "2026-12-02T02:58:09Z",
   "sense": {
-    "last_pair": "2026-12-02T02:21:17Z",
-    "last_world_pair": "2026-12-02T02:21:17Z",
-    "last_sleep": "2026-12-02T02:39:56Z"
+    "last_pair": "2026-12-02T02:50:16Z",
+    "last_world_pair": "2026-12-02T02:50:16Z",
+    "last_sleep": "2026-12-02T02:58:09Z"
   },
   "think": {
     "curriculum_open_levels": {
@@ -32,19 +32,19 @@
     "world_twin": {
       "estimator": "rloo",
       "groups": 128,
-      "pass_rate": 1.0,
-      "all_pass_rate": 1.0,
+      "pass_rate": 0.9921875,
+      "all_pass_rate": 0.984375,
       "all_fail_rate": 0.0,
-      "informative_rate": 0.0,
-      "informative_pairs": 0,
-      "mean_treatment_advantage": null,
-      "both_certified_pairs_with_cost": 128,
-      "mean_evaluations_saved": 632.4765625,
+      "informative_rate": 0.015625,
+      "informative_pairs": 2,
+      "mean_treatment_advantage": 1.0,
+      "both_certified_pairs_with_cost": 126,
+      "mean_evaluations_saved": 641.6111111111111,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
       "below_threshold": true,
-      "rate": 0,
+      "rate": 0.015625,
       "threshold": 0.1
     }
   },
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 3885,
+    "field_version": 3887,
     "genesis_heldout": {
       "field_certified": true,
       "cold_certified": false
@@ -274,13 +274,13 @@
       }
     ],
     "body_lease": {
-      "host": "gh-46779235584",
-      "heartbeat": "2026-12-02T02:39:57Z",
-      "age_min": 0.009740166666666666,
-      "alive": false,
-      "cycles": 33,
-      "cycles_per_hour": 15.2,
-      "released": true
+      "host": "gh-46779371968",
+      "heartbeat": "2026-12-02T02:58:09Z",
+      "age_min": 0.015233,
+      "alive": true,
+      "cycles": 6,
+      "cycles_per_hour": 21.1,
+      "released": false
     }
   },
   "interlink": {
