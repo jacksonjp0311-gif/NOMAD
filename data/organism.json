@@ -1,16 +1,18 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-02T00:28:44Z",
+  "ts": "2026-12-02T00:41:22Z",
   "sense": {
-    "last_pair": "2026-12-02T00:28:44Z",
-    "last_world_pair": "2026-12-02T00:28:44Z",
-    "last_sleep": "2026-12-02T00:28:17Z"
+    "last_pair": "2026-12-02T00:30:23Z",
+    "last_world_pair": "2026-12-02T00:30:23Z",
+    "last_sleep": "2026-12-02T00:41:21Z"
   },
   "think": {
     "curriculum_open_levels": {
       "mathematics": 1,
       "language": 1,
-      "coding": 1
+      "coding": 1,
+      "bridge": 3,
+      "words": 1
     }
   },
   "act_verify": {
@@ -37,7 +39,7 @@
       "informative_pairs": 2,
       "mean_treatment_advantage": 1.0,
       "both_certified_pairs_with_cost": 126,
-      "mean_evaluations_saved": 795.2857142857143,
+      "mean_evaluations_saved": 795.952380952381,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
@@ -47,10 +49,10 @@
     }
   },
   "remember": {
-    "queued": 2,
+    "queued": 0,
     "inflight": 0,
-    "certified_queued": 2,
-    "field_version": 3874,
+    "certified_queued": 0,
+    "field_version": 3875,
     "genesis_heldout": {
       "field_certified": true,
       "cold_certified": false
@@ -217,11 +219,6 @@
   "heartbeat": {
     "recent_events": [
       {
-        "ts": "2026-11-24T12:22:48Z",
-        "kind": "body_cycle_error",
-        "note": "AttributeError(\"'str' object has no attribute 'name'\")"
-      },
-      {
         "ts": "2026-11-24T12:24:46Z",
         "kind": "body_cycle_error",
         "note": "AttributeError(\"'str' object has no attribute 'name'\")"
@@ -267,16 +264,23 @@
         "minutes": 5.0,
         "action": "redispatched_body",
         "note": ""
+      },
+      {
+        "ts": "2026-12-02T00:28:51Z",
+        "kind": "heartbeat_gap",
+        "minutes": 122.0,
+        "action": "redispatched_body",
+        "note": ""
       }
     ],
     "body_lease": {
-      "host": "gh-46708023314",
-      "heartbeat": "2026-12-01T22:26:42Z",
-      "age_min": 122.03771596666667,
-      "alive": false,
-      "cycles": 30,
-      "cycles_per_hour": 13.1,
-      "released": true
+      "host": "gh-46779235584",
+      "heartbeat": "2026-12-02T00:41:22Z",
+      "age_min": 0.00069465,
+      "alive": true,
+      "cycles": 3,
+      "cycles_per_hour": 15.7,
+      "released": false
     }
   },
   "interlink": {
