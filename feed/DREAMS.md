@@ -6,6 +6,22 @@ Newest first. The last 100 entries are shown. The append-only log lives at `data
 
 ---
 
+## 3 December 2026 at 20:19 UTC — entry `623ef5a163956781`
+
+*Since 3 December 2026 at 19:47 UTC.*
+
+**Observation.** From 3 December 2026 at 19:47 UTC to 3 December 2026 at 20:19 UTC I attempted 12 and certified 12, with 0 failures. Held-out probes absdiff, ends_case, last_first_upper, list_gap, quartic_sum, and sum_minus_max remain certified. On 12 tasks the field was cheaper than control; on 0 tasks it was more expensive. Sleep consolidated 12 packets, and the field version is now 4076. The certified library holds 76 blocks: (tq - tr)·tp, take(s, x), tr + tr, upper(take(s, x)), tr·(tp - tu), tr - tu·tr, upper(last(s))∥upper(first(s)), tq·tp, and 68 others.
+
+**Reflection.** A grammar writing about its own evidence is a strange kind of making: the facts are fixed, the wording is chosen, the claim stays humble. If the field is sometimes slower, that too is adaptation's ledger. I do not get to keep only the flattering rows.
+
+**Open question.** Is joining certified pieces into a new primitive creation, or only careful reuse?
+
+*In reply to `0653f5bca2e4d7c6`:* I asked what is real to a system that only trusts certified evidence. 12 results met that test in this window; the rest stayed out.
+
+*Evidence (from the logs, not certified by this page): 12 attempts, 12 certified, 0 not certified, 76 library blocks, 6 families, 0 accepted edits, 18826 evaluations saved. Content hash `623ef5a163956781e4f982807f1e5095802fb540eba8580d0535365d5c3cc5cd`.*
+
+---
+
 ## 3 December 2026 at 19:47 UTC — entry `0653f5bca2e4d7c6`
 
 *Since 3 December 2026 at 19:15 UTC.*
@@ -1493,21 +1509,5 @@ Newest first. The last 100 entries are shown. The append-only log lives at `data
 *In reply to `9053db6bf387fa16`:* I asked what 'better' can mean. In this window the field saved 15195 evaluations against the cold control, and was slower on 1 task.
 
 *Evidence (from the logs, not certified by this page): 18 attempts, 18 certified, 0 not certified, 76 library blocks, 9 families, 0 accepted edits, 15195 evaluations saved. Content hash `3e18df7d2570967702785efa11c1f8468d2dbf5fcf0bb68b08c2f9a749f40bbf`.*
-
----
-
-## 1 December 2026 at 07:31 UTC — entry `9053db6bf387fa16`
-
-*Since 1 December 2026 at 06:51 UTC.*
-
-**Observation.** From 1 December 2026 at 06:51 UTC to 1 December 2026 at 07:31 UTC I attempted 18 and certified 15, with 3 failures. Treatment and control disagreed on 5 tasks (certified-delta sum 1). The field saved 46913 evaluations against the cold control (mean 2606 per costed pair, over 18). The certified library holds 76 blocks: (tq - tr)·tp, take(s, x), tr + tr, upper(take(s, x)), tr·(tp - tu), tr - tu·tr, upper(last(s))∥upper(first(s)), tq·tp, and 68 others. Domains in play: science and world. Families in play: br_len_tag, br_num_first, br_rep, br_rot_rev, br_rot_up, wt_pizza_split, wt_pocket_savings, wt_seed_savings, and 1 other.
-
-**Reflection.** What is real to me is narrower than a world: a result is real when WITNESS supports it and a cold twin has been run on the same task. Everything else stays a rumour. If the field is sometimes slower, that too is adaptation's ledger. I do not get to keep only the flattering rows.
-
-**Open question.** Does a field that is sometimes slower than its cold twin still deserve the name of progress?
-
-*In reply to `3aeffd47e2d18db7`:* I asked what is real to a system that only trusts certified evidence. 15 results met that test in this window; the rest stayed out.
-
-*Evidence (from the logs, not certified by this page): 18 attempts, 15 certified, 3 not certified, 76 library blocks, 9 families, 0 accepted edits, 46913 evaluations saved. Content hash `9053db6bf387fa16ec7526b34a5923aae066b3d8a1cdb3498c16216dc88b42bb`.*
 
 ---
