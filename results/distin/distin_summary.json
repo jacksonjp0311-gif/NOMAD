@@ -1,0 +1,381 @@
+{
+ "experiment": "DISTIN",
+ "switch": "NOMAD_DISTIN",
+ "default": "off",
+ "measured_from": "89a4f8e3 (snapshot, PYTHONHASHSEED=0, measured once 2026-11-27 ET)",
+ "seed": 20271019,
+ "suite_sha256": "fbaf5cf756c012e822d617021c815a5ee746902f8f2dc879740b0a1b16b11c43",
+ "hard_tasks": 22,
+ "certified": {
+  "cold": 0,
+  "empty_off": 0,
+  "empty_on": 0,
+  "trained_off": 6,
+  "trained_on": 9,
+  "trained_let2": 9,
+  "trained_shuf": 8,
+  "trained_rw": 8,
+  "math_sci_off": 6,
+  "math_sci_on": 9,
+  "math_sci_let2": 9,
+  "math_sci_shuf": 8,
+  "math_sci_rw": 8,
+  "practice_off": 4,
+  "practice_on": 6,
+  "practice_let2": 7,
+  "practice_shuf": 4,
+  "practice_rw": 4,
+  "shufmem_off": 3,
+  "shufmem_on": 5
+ },
+ "criteria": {
+  "1_it_helps": {
+   "pass": true,
+   "trained_off": 6,
+   "trained_on": 9,
+   "gain": 3,
+   "bar": 2
+  },
+  "2_empty_identical": {
+   "pass": true,
+   "empty_off": 0,
+   "empty_on": 0,
+   "cold": 0
+  },
+  "3_no_sealed_loss": {
+   "pass": true
+  },
+  "4_refutation_carries_it": {
+   "pass": true,
+   "on_sum": 24,
+   "shuffled_sum": 20,
+   "rewired_sum": 20
+  },
+  "5_zero_existing_judge_losses": {
+   "pass": false,
+   "judges": 27,
+   "losses_total": 52,
+   "losses_by_judge": {
+    "ceil": 4,
+    "clause2": 1,
+    "clause": 6,
+    "combine": 4,
+    "meaning": 14,
+    "roles": 23
+   },
+   "losses": {
+    "ceil": [
+     [
+      "/cl_h_rafts",
+      "trained_on",
+      "certified off, not on"
+     ],
+     [
+      "/cl_h_rafts",
+      "rewired_1",
+      "certified off, not on"
+     ],
+     [
+      "/cl_h_rafts",
+      "rewired_2",
+      "certified off, not on"
+     ],
+     [
+      "/cl_h_rafts",
+      "rewired_3",
+      "certified off, not on"
+     ]
+    ],
+    "clause2": [
+     [
+      "/cw_hive_left",
+      "rewired",
+      "evals 661 -> 6300"
+     ]
+    ],
+    "clause": [
+     [
+      "/cl_dome_mean",
+      "combine_report",
+      "evals 220 -> 270"
+     ],
+     [
+      "/cl_orchard_mean",
+      "rewired",
+      "evals 156 -> 168"
+     ],
+     [
+      "/cl_orchard_mean",
+      "combine_report",
+      "evals 321 -> 371"
+     ],
+     [
+      "/cl_flower_change",
+      "trained_off",
+      "evals 2259 -> 3158"
+     ],
+     [
+      "/cl_flower_change",
+      "trained_on",
+      "evals 608 -> 742"
+     ],
+     [
+      "/cl_flower_change",
+      "rewired",
+      "evals 2771 -> 3670"
+     ]
+    ],
+    "combine": [
+     [
+      "/cs_fuel_weeks",
+      "trained_on",
+      "evals 6484 -> 9672"
+     ],
+     [
+      "/cs_fuel_weeks",
+      "shuffled_1",
+      "evals 6424 -> 9632"
+     ],
+     [
+      "/cs_fuel_weeks",
+      "shuffled_2",
+      "evals 6396 -> 9632"
+     ],
+     [
+      "/cs_fuel_weeks",
+      "shuffled_3",
+      "evals 6379 -> 9602"
+     ]
+    ],
+    "meaning": [
+     [
+      "/ms_two_terminals",
+      "shuffled_1",
+      "evals 4 -> 5360"
+     ],
+     [
+      "/ms_two_terminals",
+      "shuffled_3",
+      "evals 63 -> 5370"
+     ],
+     [
+      "/ms_two_wards",
+      "shuffled_1",
+      "evals 35 -> 5617"
+     ],
+     [
+      "/ms_hay_store",
+      "trained_on",
+      "evals 64 -> 96"
+     ],
+     [
+      "/ms_ticket_savings",
+      "trained_on",
+      "evals 63 -> 75"
+     ],
+     [
+      "/ms_ticket_savings",
+      "shuffled_3",
+      "evals 123 -> 5449"
+     ],
+     [
+      "/ms_cart_trips",
+      "trained_on",
+      "evals 16 -> 20"
+     ],
+     [
+      "/ms_cart_trips",
+      "shuffled_1",
+      "evals 20 -> 5199"
+     ],
+     [
+      "/ms_porter_trips",
+      "shuffled_1",
+      "evals 22 -> 5199"
+     ],
+     [
+      "/easy_report/ms_stage_tape",
+      "shuffled_1",
+      "evals 2224 -> 2230"
+     ],
+     [
+      "/easy_report/ms_feed_left",
+      "shuffled_1",
+      "evals 3297 -> 3315"
+     ],
+     [
+      "/easy_report/ms_avg_pulse",
+      "shuffled_1",
+      "evals 3033 -> 3036"
+     ],
+     [
+      "/easy_report/ms_shuttles_needed",
+      "shuffled_1",
+      "evals 21 -> 5167"
+     ],
+     [
+      "/easy_report/ms_keeper_walk",
+      "shuffled_1",
+      "evals 1 -> 7"
+     ]
+    ],
+    "roles": [
+     [
+      "/rs_lift_change",
+      "shuffled_3",
+      "evals 1 -> 47"
+     ],
+     [
+      "/rs_lamp_broken",
+      "trained_off",
+      "evals 65 -> 125"
+     ],
+     [
+      "/rs_lamp_broken",
+      "trained_on",
+      "evals 13 -> 18"
+     ],
+     [
+      "/rs_lamp_broken",
+      "shuffled_2",
+      "evals 116 -> 165"
+     ],
+     [
+      "/rs_two_domes",
+      "shuffled_1",
+      "evals 14 -> 25"
+     ],
+     [
+      "/rs_two_domes",
+      "shuffled_2",
+      "evals 26 -> 27"
+     ],
+     [
+      "/rs_tent_canvas",
+      "shuffled_3",
+      "evals 2 -> 48"
+     ],
+     [
+      "/rs_grape_share",
+      "shuffled_1",
+      "evals 6 -> 94"
+     ],
+     [
+      "/rs_ore_pool",
+      "shuffled_1",
+      "evals 123 -> 124"
+     ],
+     [
+      "/rs_stamp_left",
+      "shuffled_1",
+      "evals 1 -> 22"
+     ],
+     [
+      "/rs_clown_kits",
+      "shuffled_2",
+      "evals 1 -> 33"
+     ],
+     [
+      "/rs_clown_kits",
+      "shuffled_3",
+      "evals 1 -> 12"
+     ],
+     [
+      "/rs_picker_pay",
+      "meaning_off",
+      "evals 5445 -> 5673"
+     ],
+     [
+      "/rs_coal_used",
+      "shuffled_1",
+      "evals 11 -> 79"
+     ],
+     [
+      "/rs_coal_used",
+      "shuffled_2",
+      "evals 79 -> 81"
+     ],
+     [
+      "/rs_coal_used",
+      "shuffled_3",
+      "evals 11 -> 79"
+     ],
+     [
+      "/rs_lens_split",
+      "shuffled_2",
+      "evals 2 -> 69"
+     ],
+     [
+      "/rs_lens_split",
+      "shuffled_3",
+      "evals 172 -> 181"
+     ],
+     [
+      "/rs_wine_savings",
+      "shuffled_3",
+      "evals 103 -> 107"
+     ],
+     [
+      "/rs_courier_weeks",
+      "shuffled_3",
+      "evals 13 -> 53"
+     ],
+     [
+      "/rs_shaft_trips",
+      "trained_off",
+      "evals 47 -> 81"
+     ],
+     [
+      "/rs_paint_lodges",
+      "shuffled_1",
+      "evals 131 -> 187"
+     ],
+     [
+      "/rs_paint_lodges",
+      "shuffled_2",
+      "evals 1 -> 110"
+     ]
+    ]
+   }
+  },
+  "6_let2_gain_kept": {
+   "pass": true,
+   "let2_trained_off_arm_distin_on": 13,
+   "off": 9,
+   "unguarded_let2": 13,
+   "bar": 11
+  },
+  "7_lucky_fits_rejected": {
+   "pass": false,
+   "wrong_returns_on": {
+    "trained": [
+     "ds_cart_four"
+    ],
+    "math_sci": [
+     "ds_cart_four"
+    ],
+    "practice": []
+   }
+  },
+  "8_lofo_and_tests": {
+   "pass": true,
+   "trained_distin_total": 5883,
+   "worst_ratio": 1.0,
+   "pytest": "660 passed, 6 skipped at the measured code (pre-registration)"
+  }
+ },
+ "overall": "FAIL",
+ "decision": "NOMAD_DISTIN stays OFF; seed 20271019 spent",
+ "report_only": {
+  "unguarded_let2": {
+   "trained": 9,
+   "math_sci": 9,
+   "practice": 7
+  },
+  "memory_control": {
+   "shufmem_off": 3,
+   "shufmem_on": 5,
+   "lost_shufmem_on": []
+  }
+ }
+}

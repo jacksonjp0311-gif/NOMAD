@@ -124,3 +124,57 @@ certified totals and gains.
 
 Decision rule: all eight -> `NOMAD_DISTIN` default ON in a separate commit; otherwise it stays OFF with an
 honest write-up here and in `results/distin/`.
+
+## Result (measured once, from 89a4f8e3, PYTHONHASHSEED=0, Nov 27 2026 ET): FAIL, stays OFF
+
+Seed **20271019 is spent** (DISTIN sealed suite, FAIL); any retry needs a new sealed suite and seed.
+Sealed DISTIN suite (sha256 fbaf5cf7..., 22 hard): cold 0, empty_off 0 = empty_on 0 (identical, every task).
+
+| field | off | **on (DISTIN)** | unguarded LET2 (report) | shuffled | rewired |
+|---|---|---|---|---|---|
+| trained (all_sci) | 6 | **9** | 9 | 8 | 8 |
+| math_sci | 6 | **9** | 9 | 8 | 8 |
+| practice | 4 | **6** | 7 | 4 | 4 |
+
+1. It helps: pass (trained_on - trained_off = +3; bar >= 2).
+2. Empty identical, cold untouched: pass.
+3. No loss on the sealed suite: pass (0 lost, 0 evaluation increases, nothing newly worse than cold; trained
+   evaluations 188,581 -> 179,078).
+4. The refutation carries it: pass (on 24 vs shuffled 20 and rewired 20, summed over the three fields).
+5. Zero per-task losses on every existing judge: **FAIL**. switch_regress over 27 judges (the 26 listed
+   plus distin itself): **52 losses** (task x arm) in 6 judges. Certification losses: ceil `cl_h_rafts`
+   (certified off, not on) in 4 arms (trained_on, rewired_1-3). Evaluation increases: roles 23 (mostly
+   shuffled arms, also `rs_lamp_broken` and `rs_shaft_trips` on trained_off), meaning 14 (`ms_hay_store`,
+   `ms_ticket_savings`, `ms_cart_trips` on trained_on, the rest shuffled arms), clause 6 (`cl_flower_change`
+   trained_off 2,259 -> 3,158), combine 4 (`cs_fuel_weeks` trained_on 6,484 -> 9,672 and shuffled arms),
+   clause2 1 (`cw_hive_left` rewired 661 -> 6,300). Every other judge had 0 losses; certified totals rose on
+   agree (98 -> 109), ceil (35 -> 39), clause (54 -> 72), clause2 (64 -> 68), combine (29 -> 39), discrim
+   (171 -> 187), let (51 -> 59), let2 (97 -> 107), meaning (158 -> 164), selfedit2 (34 -> 38), transfer4
+   (61 -> 64), transfer6 (242 -> 247). The losses come from DISTIN changing what the training fields learn
+   (kept LET2 hits during training), so the budget guarantee holds per task but not per field.
+6. LET2's gain kept: pass (let2 judge trained_off arm with DISTIN on: **13**, off 9, bar 11; equal to
+   unguarded LET2's 13).
+7. Lucky fits rejected: **FAIL**. One wrong early return, `ds_cart_four` (ceil((fa + fb) / 4)), on trained
+   and math_sci (practice 0). DISTIN returned `((fa + fb) // 2 + 1) // 2`; unguarded LET2 returned
+   `s - s // 2` with `s = (fa + fb) // 2`, the same function. Both are ceil(floor(t / 2) / 2), which is wrong
+   exactly when t = fa + fb is 1 mod 4. Shuffled and rewired made no wrong returns (they did not return).
+8. LOFO: pass (trained_distin 5,883, worst ratio 1.0x); the full test suite passed at the measured code
+   (660 passed, 6 skipped).
+
+Reported, not scored: unguarded LET2 9 / 9 / 7 with the same one wrong return; memory control shufmem off 3,
+on 5, nothing lost.
+
+What it teaches, honestly. Refutation on in-domain inputs is real signal: it beat both controls by 4,
+rejected the dev lucky fits, and kept all of LET2's sealed gain (13), where AGREE kept none. It failed twice:
+(a) `ds_cart_four`: the rival class that "outvoted" nothing was made of rewrites of one function (nested
+halving, its regrouping, its `s - s // 2` form), so agreement among equivalent programs counted as
+independence, and no alternative was the composed ceiling ceil(t / 4). The in-domain edges were drawn per
+raw input (fa, fb), never on the intermediate t = fa + fb at the composed divisor's residues, so the one
+row class that separates the two (t = 1 mod 4) was never asked. Lesson: count rival classes over distinct
+functions, not distinct trees, and place distinguishing inputs on the residues of intermediates, not only
+of inputs. (b) A guard that is budget-neutral per task can still shift what a field learns in training;
+any retry must also leave training fields byte-identical (CURRIC's bar) or accept field drift explicitly
+in its criteria. `NOMAD_DISTIN` stays off.
+
+Artifacts: `results/distin/` (summary `distin_summary.json`, sealed judge JSON, LOFO JSON, switch_regress
+compare and raw per-judge outputs).
