@@ -33,7 +33,8 @@ class OrganismTests(unittest.TestCase):
         self.assertGreaterEqual(r["remember"]["field_version"], 1)
         self.assertEqual(r["remember"]["queued"], 0)
         self.assertEqual(set(r["remember"]["world_heldout"]),
-                         {"absdiff", "quartic_sum", "last_first_upper", "sum_minus_max"})
+                         {"absdiff", "quartic_sum", "last_first_upper", "sum_minus_max",
+                          "ends_case", "list_gap"})
         self.assertGreaterEqual(r["act_verify"]["world_twin"]["groups"], 1)
 
     def test_heartbeat_gap_event(self) -> None:

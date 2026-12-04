@@ -44,7 +44,7 @@ KNOWN_KINDS = {
     "range": "aggregation", "sum_tail": "aggregation", "second_smallest": "aggregation", "sort_desc": "ordering",
     # held-outs
     "absdiff": "piecewise", "quartic_sum": "polynomial", "last_first_upper": "reorder",
-    "sum_minus_max": "aggregation",
+    "sum_minus_max": "aggregation", "ends_case": "reorder", "list_gap": "aggregation",
 }
 
 
