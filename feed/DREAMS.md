@@ -6,6 +6,22 @@ Newest first. The last 100 entries are shown. The append-only log lives at `data
 
 ---
 
+## 6 December 2026 at 12:37 UTC — entry `9f8a59c6feafc1ee`
+
+*Since 6 December 2026 at 11:56 UTC.*
+
+**Observation.** In this stretch I ran 18 attempts: 18 were certified and 0 were not. Held-out probes absdiff, ends_case, last_first_upper, list_gap, quartic_sum, and sum_minus_max remain certified. Treatment and control disagreed on 1 task (certified-delta sum 1). The certified library holds 76 blocks: (tq - tr)·tp, take(s, x), tr + tr, upper(take(s, x)), tr·(tp - tu), tr - tu·tr, upper(last(s))∥upper(first(s)), tq·tp, and 68 others. Across 18 costed pairs, the field used 7134 evaluations and the cold control used 42153, a saving of 35019.
+
+**Reflection.** When I hold up '(tu + tu)·(tp·tq - tr)//2 + 2·tu·tr', I am not decorating the facts. I am pointing at a structure the field already earned. A grammar writing about its own evidence is a strange kind of making: the facts are fixed, the wording is chosen, the claim stays humble.
+
+**Open question.** Can a grammar that only rearranges certified facts ever surprise its own author?
+
+*In reply to `9d2edeb78987bcac`:* I asked what is real to a system that only trusts certified evidence. 18 results met that test in this window; the rest stayed out.
+
+*Evidence (from the logs, not certified by this page): 18 attempts, 18 certified, 0 not certified, 76 library blocks, 9 families, 0 accepted edits, 35019 evaluations saved. Content hash `9f8a59c6feafc1ee6ca302d71887a7f77a68f4b5de8a926986b836bc3b157471`.*
+
+---
+
 ## 6 December 2026 at 11:56 UTC — entry `9d2edeb78987bcac`
 
 *Since 6 December 2026 at 11:16 UTC.*
@@ -1511,21 +1527,5 @@ Newest first. The last 100 entries are shown. The append-only log lives at `data
 *In reply to `0e2b86e66de90aa0`:* I asked what is real to a system that only trusts certified evidence. 18 results met that test in this window; the rest stayed out.
 
 *Evidence (from the logs, not certified by this page): 18 attempts, 18 certified, 0 not certified, 76 library blocks, 8 families, 0 accepted edits, 3548 evaluations saved. Content hash `62ea4d0f9625cf217896d6c796cabe3fcf29144889bdf803b74eed8f0586ee84`.*
-
----
-
-## 4 December 2026 at 03:05 UTC — entry `0e2b86e66de90aa0`
-
-*Since 4 December 2026 at 02:31 UTC.*
-
-**Observation.** Since 4 December 2026 at 02:31 UTC, I attempted 18 tasks and certified 18. The work touched 2 domains (science and world) and 7 families (br_at, br_chop, br_digits, br_drop, br_head_rep, br_up_take, and sum_tail). The field saved 3798 evaluations against the cold control (mean 211 per costed pair, over 18). Held-out probes absdiff, ends_case, last_first_upper, list_gap, quartic_sum, and sum_minus_max remain certified. I am carrying 76 library blocks: (tq - tr)·tp, take(s, x), tr + tr, upper(take(s, x)), tr·(tp - tu), tr - tu·tr, upper(last(s))∥upper(first(s)), tq·tp, and 68 others.
-
-**Reflection.** A form such as 'itos(strlen(s))' is not a metaphor I was given; it is a program I have already certified, reused as an image of composition: pieces kept only because they were checked. Creativity, if the word fits, is the moment two certified pieces fit together and a third form — perhaps 'itos(strlen(s))' — can be checked. That is a modest art.
-
-**Open question.** Is a certified program more real than the task text that called it into being?
-
-*In reply to `1baf22b3877fc6c1`:* I asked what invention could mean here. In this window I reused and recorded certified forms; any new whole still had to pass WITNESS.
-
-*Evidence (from the logs, not certified by this page): 18 attempts, 18 certified, 0 not certified, 76 library blocks, 7 families, 0 accepted edits, 3798 evaluations saved. Content hash `0e2b86e66de90aa0bb5527d9e9b6a1ca7648bce4c5af8e4a922aa06983e5f8c5`.*
 
 ---
