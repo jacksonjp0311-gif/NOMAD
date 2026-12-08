@@ -28,7 +28,7 @@
     ]
    ],
    "tree_sha256": "38c83dccb9474914589294137aed5283870393402bb187e82d3254ac6449ead7",
-   "uses": 2.7726
+   "uses": 3.6594
   },
   {
    "block_id": "L915ba1af",
@@ -53,7 +53,7 @@
     ]
    ],
    "tree_sha256": "a47c202ae79fb40749db9ed656d9912cb6819ff6790e6cbad909a647703d9df9",
-   "uses": 3.4185
+   "uses": 3.316
   },
   {
    "block_id": "Lda56c88a",
@@ -80,7 +80,7 @@
     ]
    ],
    "tree_sha256": "56030449b1887958364397ace9ab393d7dbfddc7b48557a1ff02062bbc679144",
-   "uses": 7.5422
+   "uses": 7.316
   },
   {
    "block_id": "Le41f5b00",
@@ -111,7 +111,7 @@
     ]
    ],
    "tree_sha256": "1ef9aa7d777db2360b92d31c7eeedbfeea87b86cbbe3f616c40a1451dc742f52",
-   "uses": 6.2158
+   "uses": 6.0293
   },
   {
    "block_id": "Lfd47622b",
@@ -141,7 +141,7 @@
     ]
    ],
    "tree_sha256": "8f2e0e2ed308f492019fab9ffe14f676f17b4c65fbc98777c1834d7d53f125c7",
-   "uses": 3.492
+   "uses": 3.3873
   }
  ],
  "boundaries": "Tiny typed programs (<= 7 nodes). Certified on frozen rows only; not general coding.",
@@ -1249,7 +1249,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 40,
+    "evaluations": 44,
     "library_used": [
      "Lfd47622b"
     ]
@@ -1412,7 +1412,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 67,
+    "evaluations": 60,
     "library_used": [
      "L78674ed3"
     ]
@@ -2712,21 +2712,21 @@
   "interpreter": "nomad.world.run",
   "witness": "nomad-witness-world-v1"
  },
- "packet_sha256": "8611ac4878754abf63a00711255a22a13093697e897a1b5b51e5e0bea1584e9d",
+ "packet_sha256": "3c95ea54fdacfec6c2e3eaa91f60cbdac71f1d5242450f8fda46dfbfad9a8f3e",
  "prev_sha256": "961d569a40ecd80d069303245f31a6f071b2a4fed3bfe7f3cc2c048efa9523fa",
- "published": "2026-12-08T04:57:47Z",
+ "published": "2026-12-08T05:15:04Z",
  "schema": "nomad.feed.packet.v1",
  "scores": {
   "genesis_twin": {
    "all_fail_rate": 0.0,
    "all_pass_rate": 1.0,
    "both_certified_pairs_with_cost": 10000,
-   "control_evaluations": 552359,
+   "control_evaluations": 552530,
    "estimator": "rloo",
    "groups": 10000,
    "informative_pairs": 0,
    "informative_rate": 0.0,
-   "mean_evaluations_saved": 47.2359,
+   "mean_evaluations_saved": 47.253,
    "mean_treatment_advantage": null,
    "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage.",
    "pairs_with_cost": 10000,
@@ -2795,7 +2795,7 @@
     "field": {
      "candidate": "add(mul(mul(x, x), mul(x, x)), mul(mul(y, y), mul(y, y)))",
      "certified": true,
-     "evaluations": 90039
+     "evaluations": 90174
     },
     "field_beats_control": true,
     "max_eval": 150000
@@ -2816,29 +2816,29 @@
   },
   "note": "Copied from the live scoreboard and the last held-out probe; descriptive, not certified.",
   "world_twin": {
-   "all_fail_rate": 0.0308,
-   "all_pass_rate": 0.8776,
-   "both_certified_pairs_with_cost": 8776,
-   "control_evaluations": 9535114,
+   "all_fail_rate": 0.031,
+   "all_pass_rate": 0.8774,
+   "both_certified_pairs_with_cost": 8774,
+   "control_evaluations": 9535640,
    "estimator": "rloo",
    "groups": 10000,
    "informative_pairs": 916,
    "informative_rate": 0.0916,
-   "mean_evaluations_saved": 909.8861668185962,
+   "mean_evaluations_saved": 910.1502165488945,
    "mean_treatment_advantage": 0.868995633187773,
    "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage.",
-   "pairs_with_cost": 8776,
-   "pass_rate": 0.9234,
-   "treatment_evaluations": 1549953,
-   "treatment_over_control": 0.1626
+   "pairs_with_cost": 8774,
+   "pass_rate": 0.9232,
+   "treatment_evaluations": 1549982,
+   "treatment_over_control": 0.1625
   }
  },
  "source": {
-  "commit": "da1b0c462ddeb1e174276e12d36d83d8c96a902b",
-  "field_version": 4475,
+  "commit": "4f51bc8aa595c2e38aa5702fc106d652d81f44b4",
+  "field_version": 4476,
   "host": null,
   "repo": "jacksonjp0311-gif/NOMAD",
-  "world_witnessed": 13035
+  "world_witnessed": 13036
  },
  "verification": {
   "blocks": "each block must be a subtree of a program in certified_in",
