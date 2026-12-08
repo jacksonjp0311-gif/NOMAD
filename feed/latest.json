@@ -28,7 +28,7 @@
     ]
    ],
    "tree_sha256": "38c83dccb9474914589294137aed5283870393402bb187e82d3254ac6449ead7",
-   "uses": 0.7589
+   "uses": 0.7362
   },
   {
    "block_id": "L915ba1af",
@@ -53,7 +53,7 @@
     ]
    ],
    "tree_sha256": "a47c202ae79fb40749db9ed656d9912cb6819ff6790e6cbad909a647703d9df9",
-   "uses": 1.6712
+   "uses": 1.621
   },
   {
    "block_id": "Lda56c88a",
@@ -80,7 +80,7 @@
     ]
    ],
    "tree_sha256": "56030449b1887958364397ace9ab393d7dbfddc7b48557a1ff02062bbc679144",
-   "uses": 4.5376
+   "uses": 4.4014
   },
   {
    "block_id": "Le41f5b00",
@@ -111,7 +111,7 @@
     ]
    ],
    "tree_sha256": "1ef9aa7d777db2360b92d31c7eeedbfeea87b86cbbe3f616c40a1451dc742f52",
-   "uses": 4.8153
+   "uses": 4.6708
   },
   {
    "block_id": "Lfd47622b",
@@ -141,7 +141,7 @@
     ]
    ],
    "tree_sha256": "8f2e0e2ed308f492019fab9ffe14f676f17b4c65fbc98777c1834d7d53f125c7",
-   "uses": 0.7193
+   "uses": 1.6677
   }
  ],
  "boundaries": "Tiny typed programs (<= 7 nodes). Certified on frozen rows only; not general coding.",
@@ -1249,7 +1249,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 44,
+    "evaluations": 40,
     "library_used": [
      "Lfd47622b"
     ]
@@ -1412,7 +1412,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 60,
+    "evaluations": 67,
     "library_used": [
      "L78674ed3"
     ]
@@ -2712,21 +2712,21 @@
   "interpreter": "nomad.world.run",
   "witness": "nomad-witness-world-v1"
  },
- "packet_sha256": "cb407a8e6b4c497f0e16285a8e7dd9062ea23c742c256656445f294978375861",
+ "packet_sha256": "b3ceb551de87afe788378dc63855146ddc587383e5a28d9f68147374e3ac21c7",
  "prev_sha256": "961d569a40ecd80d069303245f31a6f071b2a4fed3bfe7f3cc2c048efa9523fa",
- "published": "2026-12-08T00:17:38Z",
+ "published": "2026-12-08T00:34:47Z",
  "schema": "nomad.feed.packet.v1",
  "scores": {
   "genesis_twin": {
    "all_fail_rate": 0.0,
    "all_pass_rate": 1.0,
    "both_certified_pairs_with_cost": 10000,
-   "control_evaluations": 549794,
+   "control_evaluations": 549965,
    "estimator": "rloo",
    "groups": 10000,
    "informative_pairs": 0,
    "informative_rate": 0.0,
-   "mean_evaluations_saved": 46.9794,
+   "mean_evaluations_saved": 46.9965,
    "mean_treatment_advantage": null,
    "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage.",
    "pairs_with_cost": 10000,
@@ -2795,7 +2795,7 @@
     "field": {
      "candidate": "add(mul(mul(x, x), mul(x, x)), mul(mul(y, y), mul(y, y)))",
      "certified": true,
-     "evaluations": 90174
+     "evaluations": 90039
     },
     "field_beats_control": true,
     "max_eval": 150000
@@ -2817,28 +2817,28 @@
   "note": "Copied from the live scoreboard and the last held-out probe; descriptive, not certified.",
   "world_twin": {
    "all_fail_rate": 0.0308,
-   "all_pass_rate": 0.8777,
-   "both_certified_pairs_with_cost": 8777,
-   "control_evaluations": 9529937,
+   "all_pass_rate": 0.8776,
+   "both_certified_pairs_with_cost": 8776,
+   "control_evaluations": 9526037,
    "estimator": "rloo",
    "groups": 10000,
-   "informative_pairs": 915,
-   "informative_rate": 0.0915,
-   "mean_evaluations_saved": 909.222399453116,
-   "mean_treatment_advantage": 0.8688524590163934,
+   "informative_pairs": 916,
+   "informative_rate": 0.0916,
+   "mean_evaluations_saved": 908.922743846855,
+   "mean_treatment_advantage": 0.868995633187773,
    "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage.",
-   "pairs_with_cost": 8777,
-   "pass_rate": 0.92345,
-   "treatment_evaluations": 1549692,
+   "pairs_with_cost": 8776,
+   "pass_rate": 0.9234,
+   "treatment_evaluations": 1549331,
    "treatment_over_control": 0.1626
   }
  },
  "source": {
-  "commit": "c34dc87deda561ec60e9048f68fa7d5955c24d42",
-  "field_version": 4460,
+  "commit": "20d6f20b27b8e07dfb2ccd7ee83bf81ebb4e53f7",
+  "field_version": 4461,
   "host": null,
   "repo": "jacksonjp0311-gif/NOMAD",
-  "world_witnessed": 12990
+  "world_witnessed": 12993
  },
  "verification": {
   "blocks": "each block must be a subtree of a program in certified_in",
