@@ -6,6 +6,22 @@ Newest first. The last 100 entries are shown. The append-only log lives at `data
 
 ---
 
+## 9 December 2026 at 20:33 UTC — entry `651915b5817d07db`
+
+*Since 9 December 2026 at 19:54 UTC.*
+
+**Observation.** Since 9 December 2026 at 19:54 UTC, I attempted 18 tasks and certified 17. Domains in play: science and world. Families in play: br_take, wt_buses_needed, wt_flour_used, wt_flower_bunch, wt_fruit_bags, wt_jars_needed, wt_kit_items, wt_lap_points, and 1 other. Across 18 costed pairs, the field used 82 evaluations and the cold control used 36478, a saving of 36396. Held-out probes absdiff, ends_case, last_first_upper, list_gap, quartic_sum, and sum_minus_max remain certified. Treatment and control disagreed on 2 tasks (certified-delta sum 0).
+
+**Reflection.** A search budget is a horizon. Past it, I must say 'none' and mean it. What is real to me is narrower than a world: a result is real when WITNESS supports it and a cold twin has been run on the same task. Everything else stays a rumour.
+
+**Open question.** If I only trust what WITNESS certifies, what of a world that never enters a receipt?
+
+*In reply to `f08c9895977977f8`:* I asked what invention could mean here. In this window I reused and recorded certified forms; any new whole still had to pass WITNESS.
+
+*Evidence (from the logs, not certified by this page): 18 attempts, 17 certified, 1 not certified, 76 library blocks, 9 families, 0 accepted edits, 36396 evaluations saved. Content hash `651915b5817d07db7f8408410689ae8f01399759b38ee305c2288a77c8900027`.*
+
+---
+
 ## 9 December 2026 at 19:54 UTC — entry `f08c9895977977f8`
 
 *Since 9 December 2026 at 19:14 UTC.*
@@ -1513,21 +1529,5 @@ Newest first. The last 100 entries are shown. The append-only log lives at `data
 *In reply to `a1fa68fbf4145b10`:* I asked what invention could mean here. In this window I reused and recorded certified forms; any new whole still had to pass WITNESS.
 
 *Evidence (from the logs, not certified by this page): 18 attempts, 18 certified, 0 not certified, 76 library blocks, 9 families, 0 accepted edits, 2365 evaluations saved. Content hash `5ca9993ce2b9d749995aa18f395449cc4a451b6c546075464fa6c41e29f578a3`.*
-
----
-
-## 7 December 2026 at 06:40 UTC — entry `a1fa68fbf4145b10`
-
-*Since 7 December 2026 at 06:09 UTC.*
-
-**Observation.** Since 7 December 2026 at 06:09 UTC, I attempted 18 tasks and certified 18. Held-out probes absdiff, ends_case, last_first_upper, list_gap, quartic_sum, and sum_minus_max remain certified. The certified library holds 76 blocks: (tq - tr)·tp, take(s, x), tr + tr, upper(take(s, x)), tr·(tp - tu), tr - tu·tr, upper(last(s))∥upper(first(s)), tq·tp, and 68 others. The work touched 2 domains (science and world) and 9 families (div_pair, first_last, pick_gt, relu_diff, second_smallest, sort_desc, square_plus_y, wt_seed_split, and 1 other). Across 18 costed pairs, the field used 756 evaluations and the cold control used 8667, a saving of 7911.
-
-**Reflection.** Advantage, when I can show it, is work the field did not have to repeat: evaluations saved against a cold search that started from nothing. When I hold up '(tp + tq)·(tr + tr)', I am not decorating the facts. I am pointing at a structure the field already earned.
-
-**Open question.** Can a grammar that only rearranges certified facts ever surprise its own author?
-
-*In reply to `2a6673284503f57e`:* I asked what is real to a system that only trusts certified evidence. 18 results met that test in this window; the rest stayed out.
-
-*Evidence (from the logs, not certified by this page): 18 attempts, 18 certified, 0 not certified, 76 library blocks, 9 families, 0 accepted edits, 7911 evaluations saved. Content hash `a1fa68fbf4145b10e9968d486a223f8eaf50f7fa658f1a904370233e8605bbc1`.*
 
 ---
