@@ -1,14 +1,14 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-10T09:24:49Z",
+  "ts": "2026-12-10T09:38:53Z",
   "sense": {
-    "last_pair": "2026-12-10T09:11:37Z",
-    "last_world_pair": "2026-12-10T09:11:37Z",
-    "last_sleep": "2026-12-10T09:24:49Z"
+    "last_pair": "2026-12-10T09:25:39Z",
+    "last_world_pair": "2026-12-10T09:25:39Z",
+    "last_sleep": "2026-12-10T09:38:52Z"
   },
   "think": {
     "curriculum_open_levels": {
-      "mathematics": 1,
+      "mathematics": 2,
       "language": 1,
       "coding": 2,
       "bridge": 3,
@@ -32,19 +32,19 @@
     "world_twin": {
       "estimator": "rloo",
       "groups": 128,
-      "pass_rate": 0.84375,
-      "all_pass_rate": 0.765625,
-      "all_fail_rate": 0.078125,
-      "informative_rate": 0.15625,
-      "informative_pairs": 20,
-      "mean_treatment_advantage": 0.6,
-      "both_certified_pairs_with_cost": 98,
-      "mean_evaluations_saved": 1008.5714285714286,
+      "pass_rate": 0.85546875,
+      "all_pass_rate": 0.78125,
+      "all_fail_rate": 0.0703125,
+      "informative_rate": 0.1484375,
+      "informative_pairs": 19,
+      "mean_treatment_advantage": 0.5789473684210527,
+      "both_certified_pairs_with_cost": 100,
+      "mean_evaluations_saved": 989.71,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
       "below_threshold": false,
-      "rate": 0.15625,
+      "rate": 0.1484375,
       "threshold": 0.1
     }
   },
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 4644,
+    "field_version": 4645,
     "genesis_heldout": {
       "field_certified": true,
       "cold_certified": false
@@ -283,10 +283,10 @@
     ],
     "body_lease": {
       "host": "gh-48485476152",
-      "heartbeat": "2026-12-10T09:24:49Z",
-      "age_min": 0.011157533333333334,
+      "heartbeat": "2026-12-10T09:38:53Z",
+      "age_min": 0.005538016666666667,
       "alive": true,
-      "cycles": 9,
+      "cycles": 12,
       "cycles_per_hour": 12.9,
       "released": false
     }
