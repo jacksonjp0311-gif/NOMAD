@@ -1,10 +1,10 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-12T05:23:26Z",
+  "ts": "2026-12-12T05:47:36Z",
   "sense": {
-    "last_pair": "2026-12-12T05:00:53Z",
-    "last_world_pair": "2026-12-12T05:00:53Z",
-    "last_sleep": "2026-12-12T05:23:25Z"
+    "last_pair": "2026-12-12T05:24:17Z",
+    "last_world_pair": "2026-12-12T05:24:17Z",
+    "last_sleep": "2026-12-12T05:47:36Z"
   },
   "think": {
     "curriculum_open_levels": {
@@ -39,7 +39,7 @@
       "informative_pairs": 23,
       "mean_treatment_advantage": 0.5652173913043478,
       "both_certified_pairs_with_cost": 101,
-      "mean_evaluations_saved": 918.3267326732673,
+      "mean_evaluations_saved": 863.2673267326733,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 4771,
+    "field_version": 4772,
     "genesis_heldout": {
       "field_certified": true,
       "cold_certified": false
@@ -69,35 +69,6 @@
   },
   "evolve": {
     "recent": [
-      {
-        "organ": "selfedit",
-        "seed": 973203313,
-        "gene": "none",
-        "before": {
-          "decay": 0.97,
-          "library_k": 6,
-          "patience": 4,
-          "max_lag": 2,
-          "inv_max_constants": 2,
-          "inv_const_depth": 1,
-          "inv_rounds": 2,
-          "inv_floor_fit": 0
-        },
-        "after": {
-          "decay": 0.97,
-          "library_k": 6,
-          "patience": 4,
-          "max_lag": 2,
-          "inv_max_constants": 2,
-          "inv_const_depth": 1,
-          "inv_rounds": 2,
-          "inv_floor_fit": 0
-        },
-        "accepted": false,
-        "reason": "no_change",
-        "ts": "2026-12-12T00:08:57Z",
-        "sandbox_clean": true
-      },
       {
         "organ": "selfedit",
         "seed": 1092346347,
@@ -213,6 +184,35 @@
         "reason": "no_change",
         "ts": "2026-12-12T04:37:51Z",
         "sandbox_clean": true
+      },
+      {
+        "organ": "selfedit",
+        "seed": 3754695478,
+        "gene": "none",
+        "before": {
+          "decay": 0.97,
+          "library_k": 6,
+          "patience": 4,
+          "max_lag": 2,
+          "inv_max_constants": 2,
+          "inv_const_depth": 1,
+          "inv_rounds": 2,
+          "inv_floor_fit": 0
+        },
+        "after": {
+          "decay": 0.97,
+          "library_k": 6,
+          "patience": 4,
+          "max_lag": 2,
+          "inv_max_constants": 2,
+          "inv_const_depth": 1,
+          "inv_rounds": 2,
+          "inv_floor_fit": 0
+        },
+        "accepted": false,
+        "reason": "no_change",
+        "ts": "2026-12-12T05:47:36Z",
+        "sandbox_clean": true
       }
     ]
   },
@@ -291,11 +291,11 @@
     ],
     "body_lease": {
       "host": "gh-48913686583",
-      "heartbeat": "2026-12-12T05:23:26Z",
-      "age_min": 0.015371016666666666,
+      "heartbeat": "2026-12-12T05:47:36Z",
+      "age_min": 0.013071416666666667,
       "alive": true,
-      "cycles": 12,
-      "cycles_per_hour": 8.0,
+      "cycles": 15,
+      "cycles_per_hour": 7.9,
       "released": false
     }
   },
