@@ -1,10 +1,10 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-13T15:59:32Z",
+  "ts": "2026-12-13T16:28:18Z",
   "sense": {
-    "last_pair": "2026-12-13T15:37:45Z",
-    "last_world_pair": "2026-12-13T15:37:45Z",
-    "last_sleep": "2026-12-13T15:59:31Z"
+    "last_pair": "2026-12-13T16:15:58Z",
+    "last_world_pair": "2026-12-13T16:15:57Z",
+    "last_sleep": "2026-12-13T16:28:18Z"
   },
   "think": {
     "curriculum_open_levels": {
@@ -39,7 +39,7 @@
       "informative_pairs": 18,
       "mean_treatment_advantage": 1.0,
       "both_certified_pairs_with_cost": 110,
-      "mean_evaluations_saved": 1241.509090909091,
+      "mean_evaluations_saved": 1213.2727272727273,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 4870,
+    "field_version": 4871,
     "genesis_heldout": {
       "field_certified": true,
       "cold_certified": false
@@ -219,13 +219,6 @@
   "heartbeat": {
     "recent_events": [
       {
-        "ts": "2026-12-10T23:02:33Z",
-        "kind": "lease_takeover",
-        "previous": "gh-48611583505",
-        "age_min": 18.562633899999998,
-        "holder_status": "completed"
-      },
-      {
         "ts": "2026-12-11T11:14:37Z",
         "kind": "lease_takeover",
         "previous": "gh-48726962991",
@@ -287,15 +280,22 @@
         "previous": "gh-48996094162",
         "age_min": 17.996548766666667,
         "holder_status": "completed"
+      },
+      {
+        "ts": "2026-12-13T16:15:24Z",
+        "kind": "lease_takeover",
+        "previous": "gh-49103085038",
+        "age_min": 15.873082833333333,
+        "holder_status": "completed"
       }
     ],
     "body_lease": {
-      "host": "gh-49103085038",
-      "heartbeat": "2026-12-13T15:59:32Z",
-      "age_min": 0.009944683333333334,
+      "host": "gh-49117173491",
+      "heartbeat": "2026-12-13T16:28:18Z",
+      "age_min": 0.013917266666666667,
       "alive": true,
-      "cycles": 18,
-      "cycles_per_hour": 8.0,
+      "cycles": 3,
+      "cycles_per_hour": 14.0,
       "released": false
     }
   },
