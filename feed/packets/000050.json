@@ -28,7 +28,7 @@
     ]
    ],
    "tree_sha256": "38c83dccb9474914589294137aed5283870393402bb187e82d3254ac6449ead7",
-   "uses": 2.3245
+   "uses": 3.2248
   },
   {
    "block_id": "L915ba1af",
@@ -53,7 +53,7 @@
     ]
    ],
    "tree_sha256": "a47c202ae79fb40749db9ed656d9912cb6819ff6790e6cbad909a647703d9df9",
-   "uses": 2.7948
+   "uses": 2.7109
   },
   {
    "block_id": "Lda56c88a",
@@ -80,7 +80,7 @@
     ]
    ],
    "tree_sha256": "56030449b1887958364397ace9ab393d7dbfddc7b48557a1ff02062bbc679144",
-   "uses": 7.522
+   "uses": 7.2963
   },
   {
    "block_id": "Le41f5b00",
@@ -111,7 +111,7 @@
     ]
    ],
    "tree_sha256": "1ef9aa7d777db2360b92d31c7eeedbfeea87b86cbbe3f616c40a1451dc742f52",
-   "uses": 7.1404
+   "uses": 6.9262
   },
   {
    "block_id": "Lfd47622b",
@@ -141,7 +141,7 @@
     ]
    ],
    "tree_sha256": "8f2e0e2ed308f492019fab9ffe14f676f17b4c65fbc98777c1834d7d53f125c7",
-   "uses": 2.8736
+   "uses": 2.7874
   }
  ],
  "boundaries": "Tiny typed programs (<= 7 nodes). Certified on frozen rows only; not general coding.",
@@ -1249,7 +1249,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 40,
+    "evaluations": 44,
     "library_used": [
      "Lfd47622b"
     ]
@@ -1412,7 +1412,7 @@
    },
    "treatment": {
     "certified": true,
-    "evaluations": 67,
+    "evaluations": 60,
     "library_used": [
      "L78674ed3"
     ]
@@ -2712,21 +2712,21 @@
   "interpreter": "nomad.world.run",
   "witness": "nomad-witness-world-v1"
  },
- "packet_sha256": "c5e430517353412b0ef735dc0f801618370cd0f278dd0bbe75aed38df88dde08",
+ "packet_sha256": "6815cd20c2c07166224e2304516bdc6391f292e404010a468861d4719b1a85eb",
  "prev_sha256": "961d569a40ecd80d069303245f31a6f071b2a4fed3bfe7f3cc2c048efa9523fa",
- "published": "2026-12-14T03:12:48Z",
+ "published": "2026-12-14T03:37:29Z",
  "schema": "nomad.feed.packet.v1",
  "scores": {
   "genesis_twin": {
    "all_fail_rate": 0.0,
    "all_pass_rate": 1.0,
    "both_certified_pairs_with_cost": 10000,
-   "control_evaluations": 625376,
+   "control_evaluations": 625547,
    "estimator": "rloo",
    "groups": 10000,
    "informative_pairs": 0,
    "informative_rate": 0.0,
-   "mean_evaluations_saved": 54.5376,
+   "mean_evaluations_saved": 54.5547,
    "mean_treatment_advantage": null,
    "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage.",
    "pairs_with_cost": 10000,
@@ -2795,7 +2795,7 @@
     "field": {
      "candidate": "add(mul(mul(x, x), mul(x, x)), mul(mul(y, y), mul(y, y)))",
      "certified": true,
-     "evaluations": 90039
+     "evaluations": 90174
     },
     "field_beats_control": true,
     "max_eval": 150000
@@ -2816,29 +2816,29 @@
   },
   "note": "Copied from the live scoreboard and the last held-out probe; descriptive, not certified.",
   "world_twin": {
-   "all_fail_rate": 0.0341,
-   "all_pass_rate": 0.8611,
-   "both_certified_pairs_with_cost": 8611,
-   "control_evaluations": 10258657,
+   "all_fail_rate": 0.034,
+   "all_pass_rate": 0.8614,
+   "both_certified_pairs_with_cost": 8614,
+   "control_evaluations": 10261515,
    "estimator": "rloo",
    "groups": 10000,
-   "informative_pairs": 1048,
-   "informative_rate": 0.1048,
-   "mean_evaluations_saved": 998.7238415979562,
-   "mean_treatment_advantage": 0.8492366412213741,
+   "informative_pairs": 1046,
+   "informative_rate": 0.1046,
+   "mean_evaluations_saved": 998.6997910378453,
+   "mean_treatment_advantage": 0.8489483747609943,
    "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage.",
-   "pairs_with_cost": 8611,
-   "pass_rate": 0.9135,
-   "treatment_evaluations": 1658646,
-   "treatment_over_control": 0.1617
+   "pairs_with_cost": 8614,
+   "pass_rate": 0.9137,
+   "treatment_evaluations": 1658715,
+   "treatment_over_control": 0.1616
   }
  },
  "source": {
-  "commit": "e5cc8fae086e675115e2ac646c975813dfe6ded5",
-  "field_version": 4903,
+  "commit": "10a21b5d220a705755c349225fa5e4e6b431366d",
+  "field_version": 4904,
   "host": null,
   "repo": "jacksonjp0311-gif/NOMAD",
-  "world_witnessed": 14259
+  "world_witnessed": 14262
  },
  "verification": {
   "blocks": "each block must be a subtree of a program in certified_in",
