@@ -28,7 +28,7 @@
     ]
    ],
    "tree_sha256": "38c83dccb9474914589294137aed5283870393402bb187e82d3254ac6449ead7",
-   "uses": 2.7858
+   "uses": 2.7022
   },
   {
    "block_id": "L915ba1af",
@@ -53,7 +53,7 @@
     ]
    ],
    "tree_sha256": "a47c202ae79fb40749db9ed656d9912cb6819ff6790e6cbad909a647703d9df9",
-   "uses": 2.4314
+   "uses": 2.3585
   },
   {
    "block_id": "Lda56c88a",
@@ -80,7 +80,7 @@
     ]
    ],
    "tree_sha256": "56030449b1887958364397ace9ab393d7dbfddc7b48557a1ff02062bbc679144",
-   "uses": 4.1078
+   "uses": 3.9846
   },
   {
    "block_id": "Le41f5b00",
@@ -111,7 +111,7 @@
     ]
    ],
    "tree_sha256": "1ef9aa7d777db2360b92d31c7eeedbfeea87b86cbbe3f616c40a1451dc742f52",
-   "uses": 4.6611
+   "uses": 4.5213
   },
   {
    "block_id": "Lfd47622b",
@@ -141,7 +141,7 @@
     ]
    ],
    "tree_sha256": "8f2e0e2ed308f492019fab9ffe14f676f17b4c65fbc98777c1834d7d53f125c7",
-   "uses": 2.5116
+   "uses": 2.4362
   }
  ],
  "boundaries": "Tiny typed programs (<= 7 nodes). Certified on frozen rows only; not general coding.",
@@ -2712,27 +2712,27 @@
   "interpreter": "nomad.world.run",
   "witness": "nomad-witness-world-v1"
  },
- "packet_sha256": "963439b529ec001d58b92ea6e1fa9e546f82c3541b94410ed26d42bf5f4e4b3e",
+ "packet_sha256": "5142d3d15ab968220ac67938431ea99e33c4eff2a557b86c33a4803da4b9d0e6",
  "prev_sha256": "961d569a40ecd80d069303245f31a6f071b2a4fed3bfe7f3cc2c048efa9523fa",
- "published": "2026-12-16T00:00:45Z",
+ "published": "2026-12-16T00:15:07Z",
  "schema": "nomad.feed.packet.v1",
  "scores": {
   "genesis_twin": {
    "all_fail_rate": 0.0,
    "all_pass_rate": 1.0,
    "both_certified_pairs_with_cost": 10000,
-   "control_evaluations": 645839,
+   "control_evaluations": 646010,
    "estimator": "rloo",
    "groups": 10000,
    "informative_pairs": 0,
    "informative_rate": 0.0,
-   "mean_evaluations_saved": 56.5839,
+   "mean_evaluations_saved": 56.601,
    "mean_treatment_advantage": null,
    "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage.",
    "pairs_with_cost": 10000,
    "pass_rate": 1.0,
    "treatment_evaluations": 80000,
-   "treatment_over_control": 0.1239
+   "treatment_over_control": 0.1238
   },
   "heldout": {
    "absdiff": {
@@ -2819,26 +2819,26 @@
    "all_fail_rate": 0.0342,
    "all_pass_rate": 0.8607,
    "both_certified_pairs_with_cost": 8607,
-   "control_evaluations": 10212649,
+   "control_evaluations": 10210890,
    "estimator": "rloo",
    "groups": 10000,
    "informative_pairs": 1051,
    "informative_rate": 0.1051,
-   "mean_evaluations_saved": 997.8261879865227,
+   "mean_evaluations_saved": 997.3262460787731,
    "mean_treatment_advantage": 0.8363463368220743,
    "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage.",
    "pairs_with_cost": 8607,
    "pass_rate": 0.91325,
-   "treatment_evaluations": 1624359,
-   "treatment_over_control": 0.1591
+   "treatment_evaluations": 1626903,
+   "treatment_over_control": 0.1593
   }
  },
  "source": {
-  "commit": "797ec8da5232e61af3326b7ca26bc93d2106c69f",
-  "field_version": 5023,
+  "commit": "a75b1f11da5d56bd2a9cbebefa06b6b7318f2bb3",
+  "field_version": 5024,
   "host": null,
   "repo": "jacksonjp0311-gif/NOMAD",
-  "world_witnessed": 14595
+  "world_witnessed": 14598
  },
  "verification": {
   "blocks": "each block must be a subtree of a program in certified_in",
