@@ -1,10 +1,10 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-17T17:31:44Z",
+  "ts": "2026-12-17T17:47:04Z",
   "sense": {
-    "last_pair": "2026-12-17T17:13:45Z",
-    "last_world_pair": "2026-12-17T17:13:45Z",
-    "last_sleep": "2026-12-17T17:31:43Z"
+    "last_pair": "2026-12-17T17:32:34Z",
+    "last_world_pair": "2026-12-17T17:32:34Z",
+    "last_sleep": "2026-12-17T17:47:03Z"
   },
   "think": {
     "curriculum_open_levels": {
@@ -26,25 +26,25 @@
       "informative_pairs": 0,
       "mean_treatment_advantage": null,
       "both_certified_pairs_with_cost": 128,
-      "mean_evaluations_saved": 53.1328125,
+      "mean_evaluations_saved": 52.2890625,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "world_twin": {
       "estimator": "rloo",
       "groups": 128,
-      "pass_rate": 0.84375,
-      "all_pass_rate": 0.78125,
+      "pass_rate": 0.84765625,
+      "all_pass_rate": 0.7890625,
       "all_fail_rate": 0.09375,
-      "informative_rate": 0.125,
-      "informative_pairs": 16,
-      "mean_treatment_advantage": 0.625,
-      "both_certified_pairs_with_cost": 100,
-      "mean_evaluations_saved": 1094.33,
+      "informative_rate": 0.1171875,
+      "informative_pairs": 15,
+      "mean_treatment_advantage": 0.7333333333333333,
+      "both_certified_pairs_with_cost": 101,
+      "mean_evaluations_saved": 1234.2178217821781,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
       "below_threshold": false,
-      "rate": 0.125,
+      "rate": 0.1171875,
       "threshold": 0.1
     }
   },
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 5134,
+    "field_version": 5135,
     "genesis_heldout": {
       "field_certified": true,
       "cold_certified": false
@@ -69,35 +69,6 @@
   },
   "evolve": {
     "recent": [
-      {
-        "organ": "selfedit",
-        "seed": 2695525605,
-        "gene": "none",
-        "before": {
-          "decay": 0.97,
-          "library_k": 6,
-          "patience": 4,
-          "max_lag": 2,
-          "inv_max_constants": 2,
-          "inv_const_depth": 1,
-          "inv_rounds": 2,
-          "inv_floor_fit": 0
-        },
-        "after": {
-          "decay": 0.97,
-          "library_k": 6,
-          "patience": 4,
-          "max_lag": 2,
-          "inv_max_constants": 2,
-          "inv_const_depth": 1,
-          "inv_rounds": 2,
-          "inv_floor_fit": 0
-        },
-        "accepted": false,
-        "reason": "no_change",
-        "ts": "2026-12-17T10:34:49Z",
-        "sandbox_clean": true
-      },
       {
         "organ": "selfedit",
         "seed": 3969186005,
@@ -213,6 +184,35 @@
         "reason": "no_change",
         "ts": "2026-12-17T16:34:06Z",
         "sandbox_clean": true
+      },
+      {
+        "organ": "selfedit",
+        "seed": 1438623726,
+        "gene": "none",
+        "before": {
+          "decay": 0.97,
+          "library_k": 6,
+          "patience": 4,
+          "max_lag": 2,
+          "inv_max_constants": 2,
+          "inv_const_depth": 1,
+          "inv_rounds": 2,
+          "inv_floor_fit": 0
+        },
+        "after": {
+          "decay": 0.97,
+          "library_k": 6,
+          "patience": 4,
+          "max_lag": 2,
+          "inv_max_constants": 2,
+          "inv_const_depth": 1,
+          "inv_rounds": 2,
+          "inv_floor_fit": 0
+        },
+        "accepted": false,
+        "reason": "no_change",
+        "ts": "2026-12-17T17:47:04Z",
+        "sandbox_clean": true
       }
     ]
   },
@@ -291,11 +291,11 @@
     ],
     "body_lease": {
       "host": "gh-50067226859",
-      "heartbeat": "2026-12-17T17:31:44Z",
-      "age_min": 0.0014191666666666667,
+      "heartbeat": "2026-12-17T17:47:04Z",
+      "age_min": 0.006662116666666666,
       "alive": true,
-      "cycles": 12,
-      "cycles_per_hour": 9.3,
+      "cycles": 15,
+      "cycles_per_hour": 9.7,
       "released": false
     }
   },
