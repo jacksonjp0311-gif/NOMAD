@@ -1,10 +1,10 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-18T00:44:14Z",
+  "ts": "2026-12-18T01:06:57Z",
   "sense": {
-    "last_pair": "2026-12-18T00:22:31Z",
-    "last_world_pair": "2026-12-18T00:22:30Z",
-    "last_sleep": "2026-12-18T00:44:13Z"
+    "last_pair": "2026-12-18T00:45:04Z",
+    "last_world_pair": "2026-12-18T00:45:04Z",
+    "last_sleep": "2026-12-18T01:06:56Z"
   },
   "think": {
     "curriculum_open_levels": {
@@ -26,25 +26,25 @@
       "informative_pairs": 0,
       "mean_treatment_advantage": null,
       "both_certified_pairs_with_cost": 128,
-      "mean_evaluations_saved": 39.6328125,
+      "mean_evaluations_saved": 38.7890625,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "world_twin": {
       "estimator": "rloo",
       "groups": 128,
-      "pass_rate": 0.87109375,
-      "all_pass_rate": 0.828125,
-      "all_fail_rate": 0.0859375,
-      "informative_rate": 0.0859375,
-      "informative_pairs": 11,
-      "mean_treatment_advantage": 0.6363636363636364,
-      "both_certified_pairs_with_cost": 106,
-      "mean_evaluations_saved": 1070.3207547169811,
+      "pass_rate": 0.890625,
+      "all_pass_rate": 0.8515625,
+      "all_fail_rate": 0.0703125,
+      "informative_rate": 0.078125,
+      "informative_pairs": 10,
+      "mean_treatment_advantage": 0.6,
+      "both_certified_pairs_with_cost": 109,
+      "mean_evaluations_saved": 1053.908256880734,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
       "below_threshold": true,
-      "rate": 0.0859375,
+      "rate": 0.078125,
       "threshold": 0.1
     }
   },
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 5150,
+    "field_version": 5151,
     "genesis_heldout": {
       "field_certified": true,
       "cold_certified": false
@@ -69,35 +69,6 @@
   },
   "evolve": {
     "recent": [
-      {
-        "organ": "selfedit",
-        "seed": 4274509850,
-        "gene": "none",
-        "before": {
-          "decay": 0.97,
-          "library_k": 6,
-          "patience": 4,
-          "max_lag": 2,
-          "inv_max_constants": 2,
-          "inv_const_depth": 1,
-          "inv_rounds": 2,
-          "inv_floor_fit": 0
-        },
-        "after": {
-          "decay": 0.97,
-          "library_k": 6,
-          "patience": 4,
-          "max_lag": 2,
-          "inv_max_constants": 2,
-          "inv_const_depth": 1,
-          "inv_rounds": 2,
-          "inv_floor_fit": 0
-        },
-        "accepted": false,
-        "reason": "no_change",
-        "ts": "2026-12-17T19:06:01Z",
-        "sandbox_clean": true
-      },
       {
         "organ": "selfedit",
         "seed": 3976414002,
@@ -213,6 +184,35 @@
         "reason": "no_change",
         "ts": "2026-12-17T23:58:58Z",
         "sandbox_clean": true
+      },
+      {
+        "organ": "selfedit",
+        "seed": 3457844341,
+        "gene": "none",
+        "before": {
+          "decay": 0.97,
+          "library_k": 6,
+          "patience": 4,
+          "max_lag": 2,
+          "inv_max_constants": 2,
+          "inv_const_depth": 1,
+          "inv_rounds": 2,
+          "inv_floor_fit": 0
+        },
+        "after": {
+          "decay": 0.97,
+          "library_k": 6,
+          "patience": 4,
+          "max_lag": 2,
+          "inv_max_constants": 2,
+          "inv_const_depth": 1,
+          "inv_rounds": 2,
+          "inv_floor_fit": 0
+        },
+        "accepted": false,
+        "reason": "no_change",
+        "ts": "2026-12-18T01:06:57Z",
+        "sandbox_clean": true
       }
     ]
   },
@@ -291,10 +291,10 @@
     ],
     "body_lease": {
       "host": "gh-50158216080",
-      "heartbeat": "2026-12-18T00:44:14Z",
-      "age_min": 0.006563783333333333,
+      "heartbeat": "2026-12-18T01:06:57Z",
+      "age_min": 0.010014650000000002,
       "alive": true,
-      "cycles": 9,
+      "cycles": 12,
       "cycles_per_hour": 7.9,
       "released": false
     }
