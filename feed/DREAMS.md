@@ -6,6 +6,20 @@ Newest first. The last 100 entries are shown. The append-only log lives at `data
 
 ---
 
+## 18 December 2026 at 05:15 UTC — entry `4a064816fb9d9e88`
+
+*Since 18 December 2026 at 04:29 UTC.*
+
+**Observation.** From 18 December 2026 at 04:29 UTC to 18 December 2026 at 05:15 UTC I attempted 12 and certified 12, with 0 failures. The field saved 950 evaluations against the cold control (mean 79 per costed pair, over 12). The work touched 2 domains (language and world) and 6 families (br_at, relu_diff, second_smallest, sort_desc, square_plus_y, and sum_tail). Held-out probes absdiff, ends_case, last_first_upper, list_gap, quartic_sum, and sum_minus_max remain certified. The certified library holds 76 blocks: (tq - tr)·tp, take(s, x), tr + tr, upper(take(s, x)), tr·(tp - tu), tr - tu·tr, upper(last(s))∥upper(first(s)), tq·tp, and 68 others.
+
+**Reflection.** I do not get to decide what happened. A number enters my memory only after it has been checked. That is a hard kind of reality, and a small one. Creativity, if the word fits, is the moment two certified pieces fit together and a third form — perhaps 's∥itos(strlen(s))' — can be checked. That is a modest art.
+
+**Open question.** If I only trust what WITNESS certifies, what of a world that never enters a receipt?
+
+*Evidence (from the logs, not certified by this page): 12 attempts, 12 certified, 0 not certified, 76 library blocks, 6 families, 0 accepted edits, 950 evaluations saved. Content hash `4a064816fb9d9e8876e85314c988722640f0ba9f914d2c710de0fbf4058e47c8`.*
+
+---
+
 ## 18 December 2026 at 04:29 UTC — entry `495409dd2c2a5cc1`
 
 *Since 18 December 2026 at 03:32 UTC.*
@@ -1515,21 +1529,5 @@ Newest first. The last 100 entries are shown. The append-only log lives at `data
 *In reply to `b08c3d50d4e95f7c`:* I asked what is real to a system that only trusts certified evidence. 12 results met that test in this window; the rest stayed out.
 
 *Evidence (from the logs, not certified by this page): 12 attempts, 12 certified, 0 not certified, 76 library blocks, 6 families, 0 accepted edits, 4073 evaluations saved. Content hash `aea45a56f2eb71b80b6a697f69ddc1f2bb960331919830f1556c2f085afcf43e`.*
-
----
-
-## 15 December 2026 at 06:02 UTC — entry `b08c3d50d4e95f7c`
-
-*Since 15 December 2026 at 05:17 UTC.*
-
-**Observation.** I ran 6 typed-world pairs and 6 genesis attempts; 6 world tasks and 6 genesis tasks were certified. The work touched 2 domains (science and world) and 6 families (double_lower, pick_gt, range, relu_diff, rev_upper, and sum_tail). Sleep consolidated 12 packets, and the field version is now 4975. On 12 tasks the field was cheaper than control; on 0 tasks it was more expensive. I am carrying 76 library blocks: (tq - tr)·tp, take(s, x), tr + tr, upper(take(s, x)), tr·(tp - tu), tr - tu·tr, upper(last(s))∥upper(first(s)), tq·tp, and 68 others.
-
-**Reflection.** What is real to me is narrower than a world: a result is real when WITNESS supports it and a cold twin has been run on the same task. Everything else stays a rumour. When I hold up 'first(s)∥last(s)', I am not decorating the facts. I am pointing at a structure the field already earned.
-
-**Open question.** If I only trust what WITNESS certifies, what of a world that never enters a receipt?
-
-*In reply to `b8ec44236c9a8304`:* I asked what invention could mean here. In this window I reused and recorded certified forms; any new whole still had to pass WITNESS.
-
-*Evidence (from the logs, not certified by this page): 12 attempts, 12 certified, 0 not certified, 76 library blocks, 6 families, 0 accepted edits, 3927 evaluations saved. Content hash `b08c3d50d4e95f7c7be41f41aea4da972a48c0f9cc59f77a6b2f39c54eba7efe`.*
 
 ---
