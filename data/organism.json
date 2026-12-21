@@ -1,16 +1,16 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-21T22:32:38Z",
+  "ts": "2026-12-21T23:21:17Z",
   "sense": {
-    "last_pair": "2026-12-21T22:08:14Z",
-    "last_world_pair": "2026-12-21T22:08:14Z",
-    "last_sleep": "2026-12-21T22:32:37Z"
+    "last_pair": "2026-12-21T22:54:22Z",
+    "last_world_pair": "2026-12-21T22:54:22Z",
+    "last_sleep": "2026-12-21T23:21:16Z"
   },
   "think": {
     "curriculum_open_levels": {
       "mathematics": 1,
-      "language": 2,
-      "coding": 2,
+      "language": 1,
+      "coding": 1,
       "bridge": 3,
       "words": 1
     }
@@ -32,19 +32,19 @@
     "world_twin": {
       "estimator": "rloo",
       "groups": 128,
-      "pass_rate": 0.953125,
-      "all_pass_rate": 0.90625,
+      "pass_rate": 0.94921875,
+      "all_pass_rate": 0.8984375,
       "all_fail_rate": 0.0,
-      "informative_rate": 0.09375,
-      "informative_pairs": 12,
+      "informative_rate": 0.1015625,
+      "informative_pairs": 13,
       "mean_treatment_advantage": 1.0,
-      "both_certified_pairs_with_cost": 116,
-      "mean_evaluations_saved": 889.6724137931035,
+      "both_certified_pairs_with_cost": 115,
+      "mean_evaluations_saved": 897.6086956521739,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
-      "below_threshold": true,
-      "rate": 0.09375,
+      "below_threshold": false,
+      "rate": 0.1015625,
       "threshold": 0.1
     }
   },
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 5370,
+    "field_version": 5371,
     "genesis_heldout": {
       "field_certified": false,
       "cold_certified": false
@@ -69,35 +69,6 @@
   },
   "evolve": {
     "recent": [
-      {
-        "organ": "selfedit",
-        "seed": 3200789410,
-        "gene": "none",
-        "before": {
-          "decay": 0.97,
-          "library_k": 6,
-          "patience": 4,
-          "max_lag": 2,
-          "inv_max_constants": 2,
-          "inv_const_depth": 1,
-          "inv_rounds": 2,
-          "inv_floor_fit": 0
-        },
-        "after": {
-          "decay": 0.97,
-          "library_k": 6,
-          "patience": 4,
-          "max_lag": 2,
-          "inv_max_constants": 2,
-          "inv_const_depth": 1,
-          "inv_rounds": 2,
-          "inv_floor_fit": 0
-        },
-        "accepted": false,
-        "reason": "no_change",
-        "ts": "2026-12-21T17:06:53Z",
-        "sandbox_clean": true
-      },
       {
         "organ": "selfedit",
         "seed": 16472540,
@@ -213,18 +184,40 @@
         "reason": "no_change",
         "ts": "2026-12-21T22:07:22Z",
         "sandbox_clean": true
+      },
+      {
+        "organ": "selfedit",
+        "seed": 4088635546,
+        "gene": "none",
+        "before": {
+          "decay": 0.97,
+          "library_k": 6,
+          "patience": 4,
+          "max_lag": 2,
+          "inv_max_constants": 2,
+          "inv_const_depth": 1,
+          "inv_rounds": 2,
+          "inv_floor_fit": 0
+        },
+        "after": {
+          "decay": 0.97,
+          "library_k": 6,
+          "patience": 4,
+          "max_lag": 2,
+          "inv_max_constants": 2,
+          "inv_const_depth": 1,
+          "inv_rounds": 2,
+          "inv_floor_fit": 0
+        },
+        "accepted": false,
+        "reason": "no_change",
+        "ts": "2026-12-21T23:21:17Z",
+        "sandbox_clean": true
       }
     ]
   },
   "heartbeat": {
     "recent_events": [
-      {
-        "ts": "2026-12-20T14:49:53Z",
-        "kind": "lease_takeover",
-        "previous": "gh-50609739117",
-        "age_min": 18.0543754,
-        "holder_status": "completed"
-      },
       {
         "ts": "2026-12-20T17:20:49Z",
         "kind": "lease_takeover",
@@ -287,15 +280,22 @@
         "previous": "gh-50834720077",
         "age_min": 20.9141373,
         "holder_status": "completed"
+      },
+      {
+        "ts": "2026-12-21T22:53:47Z",
+        "kind": "lease_takeover",
+        "previous": "gh-50862724790",
+        "age_min": 21.1546424,
+        "holder_status": "completed"
       }
     ],
     "body_lease": {
-      "host": "gh-50862724790",
-      "heartbeat": "2026-12-21T22:32:38Z",
-      "age_min": 0.009092850000000001,
+      "host": "gh-50890849442",
+      "heartbeat": "2026-12-21T23:21:17Z",
+      "age_min": 0.01482965,
       "alive": true,
-      "cycles": 15,
-      "cycles_per_hour": 6.9,
+      "cycles": 3,
+      "cycles_per_hour": 6.6,
       "released": false
     }
   },
