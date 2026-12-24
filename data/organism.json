@@ -1,10 +1,10 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-24T01:19:54Z",
+  "ts": "2026-12-24T01:45:37Z",
   "sense": {
-    "last_pair": "2026-12-24T00:55:01Z",
-    "last_world_pair": "2026-12-24T00:55:01Z",
-    "last_sleep": "2026-12-24T01:19:54Z"
+    "last_pair": "2026-12-24T01:20:45Z",
+    "last_world_pair": "2026-12-24T01:20:45Z",
+    "last_sleep": "2026-12-24T01:45:36Z"
   },
   "think": {
     "curriculum_open_levels": {
@@ -32,19 +32,19 @@
     "world_twin": {
       "estimator": "rloo",
       "groups": 128,
-      "pass_rate": 0.87109375,
-      "all_pass_rate": 0.8203125,
-      "all_fail_rate": 0.078125,
-      "informative_rate": 0.1015625,
-      "informative_pairs": 13,
-      "mean_treatment_advantage": 0.6923076923076923,
-      "both_certified_pairs_with_cost": 105,
-      "mean_evaluations_saved": 1147.5047619047618,
+      "pass_rate": 0.890625,
+      "all_pass_rate": 0.84375,
+      "all_fail_rate": 0.0625,
+      "informative_rate": 0.09375,
+      "informative_pairs": 12,
+      "mean_treatment_advantage": 0.6666666666666666,
+      "both_certified_pairs_with_cost": 108,
+      "mean_evaluations_saved": 1136.6759259259259,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
-      "below_threshold": false,
-      "rate": 0.1015625,
+      "below_threshold": true,
+      "rate": 0.09375,
       "threshold": 0.1
     }
   },
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 5476,
+    "field_version": 5477,
     "genesis_heldout": {
       "field_certified": false,
       "cold_certified": false
@@ -291,11 +291,11 @@
     ],
     "body_lease": {
       "host": "gh-51448379588",
-      "heartbeat": "2026-12-24T01:19:54Z",
-      "age_min": 0.015306933333333333,
+      "heartbeat": "2026-12-24T01:45:37Z",
+      "age_min": 0.015900933333333332,
       "alive": true,
-      "cycles": 6,
-      "cycles_per_hour": 7.3,
+      "cycles": 9,
+      "cycles_per_hour": 7.2,
       "released": false
     }
   },
