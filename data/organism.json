@@ -1,10 +1,10 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-25T07:11:42Z",
+  "ts": "2026-12-25T07:35:27Z",
   "sense": {
-    "last_pair": "2026-12-25T06:47:48Z",
-    "last_world_pair": "2026-12-25T06:47:48Z",
-    "last_sleep": "2026-12-25T07:11:41Z"
+    "last_pair": "2026-12-25T07:12:32Z",
+    "last_world_pair": "2026-12-25T07:12:32Z",
+    "last_sleep": "2026-12-25T07:35:27Z"
   },
   "think": {
     "curriculum_open_levels": {
@@ -32,19 +32,19 @@
     "world_twin": {
       "estimator": "rloo",
       "groups": 128,
-      "pass_rate": 0.9453125,
-      "all_pass_rate": 0.890625,
+      "pass_rate": 0.953125,
+      "all_pass_rate": 0.90625,
       "all_fail_rate": 0.0,
-      "informative_rate": 0.109375,
-      "informative_pairs": 14,
-      "mean_treatment_advantage": 0.8571428571428571,
-      "both_certified_pairs_with_cost": 114,
-      "mean_evaluations_saved": 742.3684210526316,
+      "informative_rate": 0.09375,
+      "informative_pairs": 12,
+      "mean_treatment_advantage": 0.8333333333333334,
+      "both_certified_pairs_with_cost": 116,
+      "mean_evaluations_saved": 741.4224137931035,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
-      "below_threshold": false,
-      "rate": 0.109375,
+      "below_threshold": true,
+      "rate": 0.09375,
       "threshold": 0.1
     }
   },
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 5539,
+    "field_version": 5540,
     "genesis_heldout": {
       "field_certified": false,
       "cold_certified": false
@@ -291,11 +291,11 @@
     ],
     "body_lease": {
       "host": "gh-51720094014",
-      "heartbeat": "2026-12-25T07:11:42Z",
-      "age_min": 0.006264283333333333,
+      "heartbeat": "2026-12-25T07:35:27Z",
+      "age_min": 0.00992065,
       "alive": true,
-      "cycles": 6,
-      "cycles_per_hour": 7.2,
+      "cycles": 9,
+      "cycles_per_hour": 7.3,
       "released": false
     }
   },
