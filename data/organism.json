@@ -1,15 +1,15 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-27T19:45:25Z",
+  "ts": "2026-12-27T20:30:05Z",
   "sense": {
-    "last_pair": "2026-12-27T19:18:18Z",
-    "last_world_pair": "2026-12-27T19:18:18Z",
-    "last_sleep": "2026-12-27T19:45:24Z"
+    "last_pair": "2026-12-27T20:02:05Z",
+    "last_world_pair": "2026-12-27T20:02:05Z",
+    "last_sleep": "2026-12-27T20:30:04Z"
   },
   "think": {
     "curriculum_open_levels": {
-      "mathematics": 2,
-      "language": 2,
+      "mathematics": 1,
+      "language": 1,
       "coding": 2,
       "bridge": 3,
       "words": 1
@@ -39,7 +39,7 @@
       "informative_pairs": 12,
       "mean_treatment_advantage": 1.0,
       "both_certified_pairs_with_cost": 116,
-      "mean_evaluations_saved": 1071.301724137931,
+      "mean_evaluations_saved": 915.4051724137931,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 5674,
+    "field_version": 5675,
     "genesis_heldout": {
       "field_certified": false,
       "cold_certified": false
@@ -219,13 +219,6 @@
   "heartbeat": {
     "recent_events": [
       {
-        "ts": "2026-12-26T14:10:20Z",
-        "kind": "lease_takeover",
-        "previous": "gh-51926196300",
-        "age_min": 11.322672266666666,
-        "holder_status": "completed"
-      },
-      {
         "ts": "2026-12-26T16:40:43Z",
         "kind": "lease_takeover",
         "previous": "gh-51942503917",
@@ -287,15 +280,22 @@
         "previous": "gh-52076691962",
         "age_min": 9.270168649999999,
         "holder_status": "completed"
+      },
+      {
+        "ts": "2026-12-27T20:01:31Z",
+        "kind": "lease_takeover",
+        "previous": "gh-52128325380",
+        "age_min": 16.1022606,
+        "holder_status": "completed"
       }
     ],
     "body_lease": {
-      "host": "gh-52128325380",
-      "heartbeat": "2026-12-27T19:45:25Z",
-      "age_min": 0.0009451333333333334,
+      "host": "gh-52145397786",
+      "heartbeat": "2026-12-27T20:30:05Z",
+      "age_min": 0.009430916666666667,
       "alive": true,
-      "cycles": 15,
-      "cycles_per_hour": 6.7,
+      "cycles": 3,
+      "cycles_per_hour": 6.3,
       "released": false
     }
   },
