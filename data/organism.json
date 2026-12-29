@@ -1,10 +1,10 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-29T01:15:17Z",
+  "ts": "2026-12-29T01:45:54Z",
   "sense": {
-    "last_pair": "2026-12-29T00:48:40Z",
-    "last_world_pair": "2026-12-29T00:48:40Z",
-    "last_sleep": "2026-12-29T01:15:15Z"
+    "last_pair": "2026-12-29T01:28:32Z",
+    "last_world_pair": "2026-12-29T01:28:32Z",
+    "last_sleep": "2026-12-29T01:45:53Z"
   },
   "think": {
     "curriculum_open_levels": {
@@ -32,19 +32,19 @@
     "world_twin": {
       "estimator": "rloo",
       "groups": 128,
-      "pass_rate": 0.890625,
-      "all_pass_rate": 0.8046875,
+      "pass_rate": 0.88671875,
+      "all_pass_rate": 0.796875,
       "all_fail_rate": 0.0234375,
-      "informative_rate": 0.171875,
-      "informative_pairs": 22,
-      "mean_treatment_advantage": 0.7272727272727273,
-      "both_certified_pairs_with_cost": 103,
-      "mean_evaluations_saved": 1155.9611650485438,
+      "informative_rate": 0.1796875,
+      "informative_pairs": 23,
+      "mean_treatment_advantage": 0.7391304347826086,
+      "both_certified_pairs_with_cost": 102,
+      "mean_evaluations_saved": 1142.6666666666667,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
       "below_threshold": false,
-      "rate": 0.171875,
+      "rate": 0.1796875,
       "threshold": 0.1
     }
   },
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 5736,
+    "field_version": 5737,
     "genesis_heldout": {
       "field_certified": false,
       "cold_certified": false
@@ -219,13 +219,6 @@
   "heartbeat": {
     "recent_events": [
       {
-        "ts": "2026-12-27T05:13:03Z",
-        "kind": "lease_takeover",
-        "previous": "gh-52029823955",
-        "age_min": 24.278151616666666,
-        "holder_status": "completed"
-      },
-      {
         "ts": "2026-12-27T07:43:22Z",
         "kind": "lease_takeover",
         "previous": "gh-52045962776",
@@ -287,15 +280,22 @@
         "previous": "gh-52327046258",
         "age_min": 22.811604783333333,
         "holder_status": "completed"
+      },
+      {
+        "ts": "2026-12-29T01:27:58Z",
+        "kind": "lease_takeover",
+        "previous": "gh-52380157473",
+        "age_min": 12.70896355,
+        "holder_status": "completed"
       }
     ],
     "body_lease": {
-      "host": "gh-52380157473",
-      "heartbeat": "2026-12-29T01:15:16Z",
-      "age_min": 0.017124733333333333,
+      "host": "gh-52403974374",
+      "heartbeat": "2026-12-29T01:45:54Z",
+      "age_min": 0.00965325,
       "alive": true,
-      "cycles": 15,
-      "cycles_per_hour": 6.6,
+      "cycles": 3,
+      "cycles_per_hour": 10.1,
       "released": false
     }
   },
