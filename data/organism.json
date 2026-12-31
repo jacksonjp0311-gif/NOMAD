@@ -1,10 +1,10 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2026-12-31T14:11:08Z",
+  "ts": "2026-12-31T14:40:48Z",
   "sense": {
-    "last_pair": "2026-12-31T13:41:56Z",
-    "last_world_pair": "2026-12-31T13:41:56Z",
-    "last_sleep": "2026-12-31T14:11:07Z"
+    "last_pair": "2026-12-31T14:11:44Z",
+    "last_world_pair": "2026-12-31T14:11:44Z",
+    "last_sleep": "2026-12-31T14:40:48Z"
   },
   "think": {
     "curriculum_open_levels": {
@@ -32,19 +32,19 @@
     "world_twin": {
       "estimator": "rloo",
       "groups": 128,
-      "pass_rate": 0.9453125,
-      "all_pass_rate": 0.890625,
+      "pass_rate": 0.953125,
+      "all_pass_rate": 0.90625,
       "all_fail_rate": 0.0,
-      "informative_rate": 0.109375,
-      "informative_pairs": 14,
-      "mean_treatment_advantage": 0.42857142857142855,
-      "both_certified_pairs_with_cost": 114,
-      "mean_evaluations_saved": 678.6228070175439,
+      "informative_rate": 0.09375,
+      "informative_pairs": 12,
+      "mean_treatment_advantage": 0.3333333333333333,
+      "both_certified_pairs_with_cost": 116,
+      "mean_evaluations_saved": 698.0862068965517,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
-      "below_threshold": false,
-      "rate": 0.109375,
+      "below_threshold": true,
+      "rate": 0.09375,
       "threshold": 0.1
     }
   },
@@ -52,7 +52,7 @@
     "queued": 0,
     "inflight": 0,
     "certified_queued": 0,
-    "field_version": 5864,
+    "field_version": 5865,
     "genesis_heldout": {
       "field_certified": false,
       "cold_certified": false
@@ -291,12 +291,12 @@
     ],
     "body_lease": {
       "host": "gh-52943468294",
-      "heartbeat": "2026-12-31T14:11:08Z",
-      "age_min": 0.010606183333333333,
-      "alive": true,
-      "cycles": 12,
-      "cycles_per_hour": 6.1,
-      "released": false
+      "heartbeat": "2026-12-31T14:40:48Z",
+      "age_min": 0.009488383333333333,
+      "alive": false,
+      "cycles": 14,
+      "cycles_per_hour": 5.7,
+      "released": true
     }
   },
   "interlink": {
