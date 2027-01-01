@@ -1,149 +1,41 @@
 {
   "sense": {
-    "ts": "2027-01-01T05:38:22Z",
-    "uptime": 1798781902.9096181,
-    "packets": 17674,
+    "ts": "2027-01-01T08:23:32Z",
+    "uptime": 1798791812.997512,
+    "packets": 17677,
     "fitness": {
-      "success": 17662.0,
-      "cycles": 17662.0
+      "success": 17665.0,
+      "cycles": 17665.0
     }
   },
   "fitness": {
-    "success": 17662.0,
-    "cycles": 17662.0
+    "success": 17665.0,
+    "cycles": 17665.0
   },
   "recent_bus": [
     {
       "to": "keeper",
       "message": {
-        "ts": "2027-01-01T05:03:52Z",
+        "ts": "2027-01-01T07:55:33Z",
         "measurement": {
-          "ts": "2027-01-01T05:03:52Z",
-          "uptime": 1798779832.5970387,
-          "packets": 17672,
+          "ts": "2027-01-01T07:55:33Z",
+          "uptime": 1798790133.9420164,
+          "packets": 17674,
           "fitness": {
-            "success": 17661.0,
-            "cycles": 17661.0
+            "success": 17663.0,
+            "cycles": 17663.0
           }
         }
       },
-      "ts": "2027-01-01T05:03:52Z"
-    },
-    {
-      "to": "spark",
-      "message": {
-        "mode": "sleep",
-        "arm": "treatment",
-        "status": "consolidated",
-        "learner": {
-          "claimed": 2,
-          "applied": [
-            {
-              "packet_id": "c2f61b2ad20d6656",
-              "task": "domain:language",
-              "lag": 0,
-              "weight": 1.0
-            },
-            {
-              "packet_id": "da3b893fafa05819",
-              "task": "world:sort_desc",
-              "lag": 0,
-              "weight": 1.0,
-              "world": true
-            }
-          ],
-          "dropped": {},
-          "refused": [],
-          "recovered": false,
-          "field_version_before": 5896,
-          "field_version_after": 5897,
-          "prior_source": "current",
-          "prior_witnessed": 17651,
-          "world_applied": 1,
-          "world_witnessed": 17074,
-          "variation_applied": 1,
-          "variation_archive": 48,
-          "decay": 0.97,
-          "policy": {
-            "max_lag": 2,
-            "mode": "mask",
-            "decay": 0.5,
-            "min_weight": 0.25
-          }
-        },
-        "pending_pruned": 0,
-        "world_heldout": {
-          "absdiff": "certified_correctness",
-          "quartic_sum": "certified_correctness",
-          "last_first_upper": "evaluations",
-          "sum_minus_max": "evaluations",
-          "ends_case": "certified_correctness",
-          "list_gap": "evaluations"
-        },
-        "twin": {
-          "estimator": "rloo",
-          "groups": 64,
-          "pass_rate": 0.8828125,
-          "all_pass_rate": 0.78125,
-          "all_fail_rate": 0.015625,
-          "informative_rate": 0.203125,
-          "informative_pairs": 13,
-          "mean_treatment_advantage": 0.6923076923076923,
-          "both_certified_pairs_with_cost": 50,
-          "mean_evaluations_saved": 397.84,
-          "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
-        },
-        "merged": 0,
-        "rules": {
-          "noop": 17673,
-          "majority": 17673,
-          "growth": 17673,
-          "decay": 17673,
-          "stabilize": 17673,
-          "winner": "stabilize"
-        },
-        "rewrite": {
-          "status": "no_candidates"
-        },
-        "interlink_applied": {
-          "applied": false
-        },
-        "telemetry": {
-          "ts": "2027-01-01T05:03:52Z",
-          "uptime": 1798779832.5970387,
-          "packets": 17672,
-          "fitness": {
-            "success": 17661.0,
-            "cycles": 17661.0
-          }
-        },
-        "ts": "2027-01-01T05:18:00Z"
-      },
-      "ts": "2027-01-01T05:18:00Z"
-    },
-    {
-      "to": "keeper",
-      "message": {
-        "ts": "2027-01-01T05:18:47Z",
-        "measurement": {
-          "ts": "2027-01-01T05:18:47Z",
-          "uptime": 1798780727.9204903,
-          "packets": 17673,
-          "fitness": {
-            "success": 17661.0,
-            "cycles": 17661.0
-          }
-        }
-      },
-      "ts": "2027-01-01T05:18:47Z"
+      "ts": "2027-01-01T07:55:33Z"
     },
     {
       "to": "keeper",
       "message": {
         "mode": "awake",
-        "arm": "control",
-        "pair_id": "51eef992d636",
-        "field_version": 5897,
+        "arm": "treatment",
+        "pair_id": "de8ca54c5974",
+        "field_version": 5898,
         "task": "domain:language",
         "proposal": {
           "task": "domain:language",
@@ -155,7 +47,7 @@
         "context": [
           {
             "overlap": 30,
-            "count": 8279,
+            "count": 8281,
             "label": "domain:language",
             "size": 30,
             "receipt": {
@@ -192,7 +84,7 @@
           },
           {
             "overlap": 30,
-            "count": 8274,
+            "count": 8276,
             "label": "domain:language",
             "size": 30,
             "receipt": {
@@ -227,7 +119,7 @@
           },
           {
             "overlap": 30,
-            "count": 8273,
+            "count": 8275,
             "label": "domain:language",
             "size": 30,
             "receipt": {
@@ -256,544 +148,6 @@
                   "source": "domain"
                 },
                 "operator": "Sub"
-              }
-            },
-            "orbit": true
-          },
-          {
-            "overlap": 30,
-            "count": 8272,
-            "label": "domain:language",
-            "size": 30,
-            "receipt": {
-              "predicted": "exercise domain",
-              "measured": "witness_and_final",
-              "context": {
-                "task": "domain:language",
-                "arm": "treatment",
-                "certified": true,
-                "packet_id": "50b5935395fa72b6",
-                "field_version": 4,
-                "lag": 0,
-                "weight": 1.0,
-                "bias": {
-                  "operator": "Sub",
-                  "examples": "language",
-                  "reason": "domain:language",
-                  "overlap": 0,
-                  "label": "domain:language"
-                },
-                "tool": {
-                  "domain": "language",
-                  "tool": "measure_pattern",
-                  "reason": "domain:language",
-                  "examples": 3,
-                  "source": "domain"
-                },
-                "operator": "Sub"
-              }
-            },
-            "orbit": true
-          },
-          {
-            "overlap": 30,
-            "count": 3109,
-            "label": "domain:language",
-            "size": 30,
-            "receipt": {
-              "predicted": "exercise domain",
-              "measured": "witness_and_final",
-              "context": {
-                "task": "domain:language",
-                "arm": "treatment",
-                "certified": true,
-                "packet_id": "bee3719099106027",
-                "field_version": 5130,
-                "lag": 0,
-                "weight": 1.0,
-                "bias": {
-                  "operator": "Sub",
-                  "examples": "language",
-                  "reason": "domain:language",
-                  "overlap": 0,
-                  "label": "domain:language"
-                },
-                "tool": {
-                  "domain": "language",
-                  "tool": "measure_pattern",
-                  "reason": "domain:language",
-                  "examples": 3,
-                  "source": "domain"
-                },
-                "operator": "Sub"
-              }
-            },
-            "orbit": true
-          },
-          {
-            "overlap": 30,
-            "count": 3108,
-            "label": "domain:language",
-            "size": 30,
-            "receipt": {
-              "predicted": "exercise domain",
-              "measured": "witness_and_final",
-              "context": {
-                "task": "domain:language",
-                "arm": "treatment",
-                "certified": true,
-                "packet_id": "0f17706c3b1a01cb",
-                "field_version": 5130,
-                "lag": 0,
-                "weight": 1.0,
-                "bias": {
-                  "operator": "Sub",
-                  "examples": "language",
-                  "reason": "domain:language",
-                  "overlap": 0,
-                  "label": "domain:language"
-                },
-                "tool": {
-                  "domain": "language",
-                  "tool": "measure_pattern",
-                  "reason": "domain:language",
-                  "examples": 3,
-                  "source": "domain"
-                },
-                "operator": "Sub"
-              }
-            },
-            "orbit": true
-          },
-          {
-            "overlap": 30,
-            "count": 3107,
-            "label": "domain:language",
-            "size": 30,
-            "receipt": {
-              "predicted": "exercise domain",
-              "measured": "witness_and_final",
-              "context": {
-                "task": "domain:language",
-                "arm": "treatment",
-                "certified": true,
-                "packet_id": "f6dc3c8700d9a841",
-                "field_version": 5130,
-                "lag": 0,
-                "weight": 1.0,
-                "bias": {
-                  "operator": "Sub",
-                  "examples": "language",
-                  "reason": "domain:language",
-                  "overlap": 0,
-                  "label": "domain:language"
-                },
-                "tool": {
-                  "domain": "language",
-                  "tool": "measure_pattern",
-                  "reason": "domain:language",
-                  "examples": 3,
-                  "source": "domain"
-                },
-                "operator": "Sub"
-              }
-            },
-            "orbit": true
-          },
-          {
-            "overlap": 30,
-            "count": 3105,
-            "label": "domain:language",
-            "size": 30,
-            "receipt": {
-              "predicted": "exercise domain",
-              "measured": "witness_and_final",
-              "context": {
-                "task": "domain:language",
-                "arm": "treatment",
-                "certified": true,
-                "packet_id": "d26604b3a37acbb3",
-                "field_version": 5131,
-                "lag": 0,
-                "weight": 1.0,
-                "bias": {
-                  "operator": "Sub",
-                  "examples": "language",
-                  "reason": "domain:language",
-                  "overlap": 0,
-                  "label": "domain:language"
-                },
-                "tool": {
-                  "domain": "language",
-                  "tool": "measure_pattern",
-                  "reason": "domain:language",
-                  "examples": 3,
-                  "source": "domain"
-                },
-                "operator": "Sub"
-              }
-            },
-            "orbit": true
-          }
-        ],
-        "version_space": {
-          "abstain": false,
-          "operator": null,
-          "reason": "no domain"
-        },
-        "bias": {
-          "operator": "Sub",
-          "examples": "language",
-          "reason": "domain:language",
-          "overlap": 0,
-          "label": "domain:language"
-        },
-        "tool": {
-          "domain": "language",
-          "tool": "measure_pattern",
-          "reason": "domain:language",
-          "examples": 3,
-          "source": "domain"
-        },
-        "example_source": "domain",
-        "context_sig": 1216,
-        "operator_order": [
-          "Add",
-          "Sub",
-          "Mult"
-        ],
-        "prior_witnessed": 0,
-        "sim_history": [
-          {
-            "ts": "2027-01-01T04:00:18Z",
-            "edit": "packet:domain:language",
-            "predicted": "exercise domain",
-            "measured": "witness_and_final",
-            "context": {
-              "task": "domain:language",
-              "arm": "control",
-              "bias": {
-                "operator": "Sub",
-                "examples": "language",
-                "reason": "domain:language",
-                "overlap": 0,
-                "label": "domain:language"
-              },
-              "tool": {
-                "domain": "language",
-                "tool": "measure_pattern",
-                "reason": "domain:language",
-                "examples": 3,
-                "source": "domain"
-              },
-              "certified": true,
-              "version_space": {
-                "abstain": false,
-                "operator": null,
-                "reason": "no domain"
-              }
-            }
-          },
-          {
-            "ts": "2027-01-01T04:00:18Z",
-            "edit": "packet:domain:language",
-            "predicted": "exercise domain",
-            "measured": "witness_and_final",
-            "context": {
-              "task": "domain:language",
-              "arm": "treatment",
-              "bias": {
-                "operator": "Sub",
-                "examples": "language",
-                "reason": "domain:language",
-                "overlap": 0,
-                "label": "domain:language"
-              },
-              "tool": {
-                "domain": "language",
-                "tool": "measure_pattern",
-                "reason": "domain:language",
-                "examples": 3,
-                "source": "domain"
-              },
-              "certified": true,
-              "version_space": {
-                "abstain": false,
-                "operator": null,
-                "reason": "no domain"
-              }
-            }
-          },
-          {
-            "ts": "2027-01-01T04:17:50Z",
-            "edit": "packet:domain:language",
-            "predicted": "exercise domain",
-            "measured": "witness_and_final",
-            "context": {
-              "task": "domain:language",
-              "arm": "control",
-              "bias": {
-                "operator": "Sub",
-                "examples": "language",
-                "reason": "domain:language",
-                "overlap": 0,
-                "label": "domain:language"
-              },
-              "tool": {
-                "domain": "language",
-                "tool": "measure_pattern",
-                "reason": "domain:language",
-                "examples": 3,
-                "source": "domain"
-              },
-              "certified": true,
-              "version_space": {
-                "abstain": false,
-                "operator": null,
-                "reason": "no domain"
-              }
-            }
-          },
-          {
-            "ts": "2027-01-01T04:17:50Z",
-            "edit": "packet:domain:language",
-            "predicted": "exercise domain",
-            "measured": "witness_and_final",
-            "context": {
-              "task": "domain:language",
-              "arm": "treatment",
-              "bias": {
-                "operator": "Sub",
-                "examples": "language",
-                "reason": "domain:language",
-                "overlap": 0,
-                "label": "domain:language"
-              },
-              "tool": {
-                "domain": "language",
-                "tool": "measure_pattern",
-                "reason": "domain:language",
-                "examples": 3,
-                "source": "domain"
-              },
-              "certified": true,
-              "version_space": {
-                "abstain": false,
-                "operator": null,
-                "reason": "no domain"
-              }
-            }
-          },
-          {
-            "ts": "2027-01-01T04:33:39Z",
-            "edit": "packet:domain:language",
-            "predicted": "exercise domain",
-            "measured": "witness_and_final",
-            "context": {
-              "task": "domain:language",
-              "arm": "control",
-              "bias": {
-                "operator": "Sub",
-                "examples": "language",
-                "reason": "domain:language",
-                "overlap": 0,
-                "label": "domain:language"
-              },
-              "tool": {
-                "domain": "language",
-                "tool": "measure_pattern",
-                "reason": "domain:language",
-                "examples": 3,
-                "source": "domain"
-              },
-              "certified": true,
-              "version_space": {
-                "abstain": false,
-                "operator": null,
-                "reason": "no domain"
-              }
-            }
-          },
-          {
-            "ts": "2027-01-01T04:33:40Z",
-            "edit": "packet:domain:language",
-            "predicted": "exercise domain",
-            "measured": "witness_and_final",
-            "context": {
-              "task": "domain:language",
-              "arm": "treatment",
-              "bias": {
-                "operator": "Sub",
-                "examples": "language",
-                "reason": "domain:language",
-                "overlap": 0,
-                "label": "domain:language"
-              },
-              "tool": {
-                "domain": "language",
-                "tool": "measure_pattern",
-                "reason": "domain:language",
-                "examples": 3,
-                "source": "domain"
-              },
-              "certified": true,
-              "version_space": {
-                "abstain": false,
-                "operator": null,
-                "reason": "no domain"
-              }
-            }
-          },
-          {
-            "ts": "2027-01-01T05:01:28Z",
-            "edit": "packet:domain:language",
-            "predicted": "exercise domain",
-            "measured": "witness_and_final",
-            "context": {
-              "task": "domain:language",
-              "arm": "control",
-              "bias": {
-                "operator": "Sub",
-                "examples": "language",
-                "reason": "domain:language",
-                "overlap": 0,
-                "label": "domain:language"
-              },
-              "tool": {
-                "domain": "language",
-                "tool": "measure_pattern",
-                "reason": "domain:language",
-                "examples": 3,
-                "source": "domain"
-              },
-              "certified": true,
-              "version_space": {
-                "abstain": false,
-                "operator": null,
-                "reason": "no domain"
-              }
-            }
-          },
-          {
-            "ts": "2027-01-01T05:01:28Z",
-            "edit": "packet:domain:language",
-            "predicted": "exercise domain",
-            "measured": "witness_and_final",
-            "context": {
-              "task": "domain:language",
-              "arm": "treatment",
-              "bias": {
-                "operator": "Sub",
-                "examples": "language",
-                "reason": "domain:language",
-                "overlap": 0,
-                "label": "domain:language"
-              },
-              "tool": {
-                "domain": "language",
-                "tool": "measure_pattern",
-                "reason": "domain:language",
-                "examples": 3,
-                "source": "domain"
-              },
-              "certified": true,
-              "version_space": {
-                "abstain": false,
-                "operator": null,
-                "reason": "no domain"
-              }
-            }
-          }
-        ],
-        "candidate": "(x-y)",
-        "public_correct": true,
-        "witness_supported": true,
-        "final_correct": true,
-        "certified": true,
-        "evaluations": 29,
-        "abstained": false,
-        "telemetry": {
-          "ts": "2027-01-01T05:18:47Z",
-          "uptime": 1798780727.9204903,
-          "packets": 17673,
-          "fitness": {
-            "success": 17661.0,
-            "cycles": 17661.0
-          }
-        },
-        "ts": "2027-01-01T05:18:48Z",
-        "gate": {
-          "pass": true,
-          "reason": "witness_and_final"
-        }
-      },
-      "ts": "2027-01-01T05:18:48Z"
-    },
-    {
-      "to": "keeper",
-      "message": {
-        "ts": "2027-01-01T05:18:48Z",
-        "measurement": {
-          "ts": "2027-01-01T05:18:48Z",
-          "uptime": 1798780728.1798556,
-          "packets": 17673,
-          "fitness": {
-            "success": 17661.0,
-            "cycles": 17661.0
-          }
-        }
-      },
-      "ts": "2027-01-01T05:18:48Z"
-    },
-    {
-      "to": "keeper",
-      "message": {
-        "mode": "awake",
-        "arm": "treatment",
-        "pair_id": "51eef992d636",
-        "field_version": 5897,
-        "task": "domain:language",
-        "proposal": {
-          "task": "domain:language",
-          "reason": "exercise domain",
-          "source": "field",
-          "domain": "language"
-        },
-        "acting_domain": "language",
-        "context": [
-          {
-            "overlap": 30,
-            "count": 8279,
-            "label": "domain:language",
-            "size": 30,
-            "receipt": {
-              "predicted": "exercise domain",
-              "measured": "witness_and_final",
-              "context": {
-                "task": "domain:language",
-                "arm": "treatment",
-                "proposal": {
-                  "task": "domain:language",
-                  "reason": "exercise domain",
-                  "source": "field",
-                  "domain": "language"
-                },
-                "bias": {
-                  "operator": "Sub",
-                  "examples": "language",
-                  "reason": "domain:language",
-                  "overlap": 0,
-                  "label": "domain:language"
-                },
-                "tool": {
-                  "domain": "language",
-                  "tool": "measure_pattern",
-                  "reason": "domain:language",
-                  "examples": 3,
-                  "source": "domain"
-                },
-                "operator": "Sub",
-                "certified": true
               }
             },
             "orbit": true
@@ -810,76 +164,6 @@
                 "task": "domain:language",
                 "arm": "treatment",
                 "certified": true,
-                "packet_id": "1a447d2bc3c6648a",
-                "field_version": 4,
-                "lag": 0,
-                "weight": 1.0,
-                "bias": {
-                  "operator": "Sub",
-                  "examples": "language",
-                  "reason": "domain:language",
-                  "overlap": 0,
-                  "label": "domain:language"
-                },
-                "tool": {
-                  "domain": "language",
-                  "tool": "measure_pattern",
-                  "reason": "domain:language",
-                  "examples": 3,
-                  "source": "domain"
-                },
-                "operator": "Sub"
-              }
-            },
-            "orbit": true
-          },
-          {
-            "overlap": 30,
-            "count": 8273,
-            "label": "domain:language",
-            "size": 30,
-            "receipt": {
-              "predicted": "exercise domain",
-              "measured": "witness_and_final",
-              "context": {
-                "task": "domain:language",
-                "arm": "treatment",
-                "certified": true,
-                "packet_id": "c14d90210970f90e",
-                "field_version": 4,
-                "lag": 0,
-                "weight": 1.0,
-                "bias": {
-                  "operator": "Sub",
-                  "examples": "language",
-                  "reason": "domain:language",
-                  "overlap": 0,
-                  "label": "domain:language"
-                },
-                "tool": {
-                  "domain": "language",
-                  "tool": "measure_pattern",
-                  "reason": "domain:language",
-                  "examples": 3,
-                  "source": "domain"
-                },
-                "operator": "Sub"
-              }
-            },
-            "orbit": true
-          },
-          {
-            "overlap": 30,
-            "count": 8272,
-            "label": "domain:language",
-            "size": 30,
-            "receipt": {
-              "predicted": "exercise domain",
-              "measured": "witness_and_final",
-              "context": {
-                "task": "domain:language",
-                "arm": "treatment",
-                "certified": true,
                 "packet_id": "50b5935395fa72b6",
                 "field_version": 4,
                 "lag": 0,
@@ -905,7 +189,7 @@
           },
           {
             "overlap": 30,
-            "count": 3109,
+            "count": 3111,
             "label": "domain:language",
             "size": 30,
             "receipt": {
@@ -940,7 +224,7 @@
           },
           {
             "overlap": 30,
-            "count": 3108,
+            "count": 3110,
             "label": "domain:language",
             "size": 30,
             "receipt": {
@@ -975,7 +259,7 @@
           },
           {
             "overlap": 30,
-            "count": 3107,
+            "count": 3109,
             "label": "domain:language",
             "size": 30,
             "receipt": {
@@ -1010,7 +294,7 @@
           },
           {
             "overlap": 30,
-            "count": 3105,
+            "count": 3107,
             "label": "domain:language",
             "size": 30,
             "receipt": {
@@ -1070,128 +354,8 @@
           "Add",
           "Mult"
         ],
-        "prior_witnessed": 17651,
+        "prior_witnessed": 17652,
         "sim_history": [
-          {
-            "ts": "2027-01-01T04:00:18Z",
-            "edit": "packet:domain:language",
-            "predicted": "exercise domain",
-            "measured": "witness_and_final",
-            "context": {
-              "task": "domain:language",
-              "arm": "treatment",
-              "bias": {
-                "operator": "Sub",
-                "examples": "language",
-                "reason": "domain:language",
-                "overlap": 0,
-                "label": "domain:language"
-              },
-              "tool": {
-                "domain": "language",
-                "tool": "measure_pattern",
-                "reason": "domain:language",
-                "examples": 3,
-                "source": "domain"
-              },
-              "certified": true,
-              "version_space": {
-                "abstain": false,
-                "operator": null,
-                "reason": "no domain"
-              }
-            }
-          },
-          {
-            "ts": "2027-01-01T04:17:50Z",
-            "edit": "packet:domain:language",
-            "predicted": "exercise domain",
-            "measured": "witness_and_final",
-            "context": {
-              "task": "domain:language",
-              "arm": "control",
-              "bias": {
-                "operator": "Sub",
-                "examples": "language",
-                "reason": "domain:language",
-                "overlap": 0,
-                "label": "domain:language"
-              },
-              "tool": {
-                "domain": "language",
-                "tool": "measure_pattern",
-                "reason": "domain:language",
-                "examples": 3,
-                "source": "domain"
-              },
-              "certified": true,
-              "version_space": {
-                "abstain": false,
-                "operator": null,
-                "reason": "no domain"
-              }
-            }
-          },
-          {
-            "ts": "2027-01-01T04:17:50Z",
-            "edit": "packet:domain:language",
-            "predicted": "exercise domain",
-            "measured": "witness_and_final",
-            "context": {
-              "task": "domain:language",
-              "arm": "treatment",
-              "bias": {
-                "operator": "Sub",
-                "examples": "language",
-                "reason": "domain:language",
-                "overlap": 0,
-                "label": "domain:language"
-              },
-              "tool": {
-                "domain": "language",
-                "tool": "measure_pattern",
-                "reason": "domain:language",
-                "examples": 3,
-                "source": "domain"
-              },
-              "certified": true,
-              "version_space": {
-                "abstain": false,
-                "operator": null,
-                "reason": "no domain"
-              }
-            }
-          },
-          {
-            "ts": "2027-01-01T04:33:39Z",
-            "edit": "packet:domain:language",
-            "predicted": "exercise domain",
-            "measured": "witness_and_final",
-            "context": {
-              "task": "domain:language",
-              "arm": "control",
-              "bias": {
-                "operator": "Sub",
-                "examples": "language",
-                "reason": "domain:language",
-                "overlap": 0,
-                "label": "domain:language"
-              },
-              "tool": {
-                "domain": "language",
-                "tool": "measure_pattern",
-                "reason": "domain:language",
-                "examples": 3,
-                "source": "domain"
-              },
-              "certified": true,
-              "version_space": {
-                "abstain": false,
-                "operator": null,
-                "reason": "no domain"
-              }
-            }
-          },
           {
             "ts": "2027-01-01T04:33:40Z",
             "edit": "packet:domain:language",
@@ -1311,6 +475,126 @@
                 "reason": "no domain"
               }
             }
+          },
+          {
+            "ts": "2027-01-01T05:18:48Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T07:55:17Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "control",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T07:55:18Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T07:55:33Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "control",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
           }
         ],
         "candidate": "(x-y)",
@@ -1321,37 +605,1253 @@
         "evaluations": 8,
         "abstained": false,
         "telemetry": {
-          "ts": "2027-01-01T05:18:48Z",
-          "uptime": 1798780728.1798556,
-          "packets": 17673,
+          "ts": "2027-01-01T07:55:33Z",
+          "uptime": 1798790133.9420164,
+          "packets": 17674,
           "fitness": {
-            "success": 17661.0,
-            "cycles": 17661.0
+            "success": 17663.0,
+            "cycles": 17663.0
           }
         },
-        "ts": "2027-01-01T05:18:48Z",
+        "ts": "2027-01-01T07:55:34Z",
         "gate": {
           "pass": true,
           "reason": "witness_and_final"
         }
       },
-      "ts": "2027-01-01T05:18:48Z"
+      "ts": "2027-01-01T07:55:34Z"
     },
     {
       "to": "keeper",
       "message": {
-        "ts": "2027-01-01T05:20:34Z",
+        "ts": "2027-01-01T07:55:49Z",
         "measurement": {
-          "ts": "2027-01-01T05:20:34Z",
-          "uptime": 1798780834.7009587,
-          "packets": 17673,
+          "ts": "2027-01-01T07:55:49Z",
+          "uptime": 1798790149.5845163,
+          "packets": 17674,
           "fitness": {
-            "success": 17662.0,
-            "cycles": 17662.0
+            "success": 17664.0,
+            "cycles": 17664.0
           }
         }
       },
-      "ts": "2027-01-01T05:20:34Z"
+      "ts": "2027-01-01T07:55:49Z"
+    },
+    {
+      "to": "keeper",
+      "message": {
+        "mode": "awake",
+        "arm": "control",
+        "pair_id": "8ba8dc50d4e5",
+        "field_version": 5898,
+        "task": "domain:language",
+        "proposal": {
+          "task": "domain:language",
+          "reason": "exercise domain",
+          "source": "field",
+          "domain": "language"
+        },
+        "acting_domain": "language",
+        "context": [
+          {
+            "overlap": 30,
+            "count": 8281,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "proposal": {
+                  "task": "domain:language",
+                  "reason": "exercise domain",
+                  "source": "field",
+                  "domain": "language"
+                },
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub",
+                "certified": true
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 8276,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "1a447d2bc3c6648a",
+                "field_version": 4,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 8275,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "c14d90210970f90e",
+                "field_version": 4,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 8274,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "50b5935395fa72b6",
+                "field_version": 4,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 3111,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "bee3719099106027",
+                "field_version": 5130,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 3110,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "0f17706c3b1a01cb",
+                "field_version": 5130,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 3109,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "f6dc3c8700d9a841",
+                "field_version": 5130,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 3107,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "d26604b3a37acbb3",
+                "field_version": 5131,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          }
+        ],
+        "version_space": {
+          "abstain": false,
+          "operator": null,
+          "reason": "no domain"
+        },
+        "bias": {
+          "operator": "Sub",
+          "examples": "language",
+          "reason": "domain:language",
+          "overlap": 0,
+          "label": "domain:language"
+        },
+        "tool": {
+          "domain": "language",
+          "tool": "measure_pattern",
+          "reason": "domain:language",
+          "examples": 3,
+          "source": "domain"
+        },
+        "example_source": "domain",
+        "context_sig": 1216,
+        "operator_order": [
+          "Add",
+          "Sub",
+          "Mult"
+        ],
+        "prior_witnessed": 0,
+        "sim_history": [
+          {
+            "ts": "2027-01-01T05:01:28Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "control",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T05:01:28Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T05:18:48Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "control",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T05:18:48Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T07:55:17Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "control",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T07:55:18Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T07:55:33Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "control",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T07:55:34Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          }
+        ],
+        "candidate": "(x-y)",
+        "public_correct": true,
+        "witness_supported": true,
+        "final_correct": true,
+        "certified": true,
+        "evaluations": 29,
+        "abstained": false,
+        "telemetry": {
+          "ts": "2027-01-01T07:55:49Z",
+          "uptime": 1798790149.5845163,
+          "packets": 17674,
+          "fitness": {
+            "success": 17664.0,
+            "cycles": 17664.0
+          }
+        },
+        "ts": "2027-01-01T07:55:49Z",
+        "gate": {
+          "pass": true,
+          "reason": "witness_and_final"
+        }
+      },
+      "ts": "2027-01-01T07:55:49Z"
+    },
+    {
+      "to": "keeper",
+      "message": {
+        "ts": "2027-01-01T07:55:49Z",
+        "measurement": {
+          "ts": "2027-01-01T07:55:49Z",
+          "uptime": 1798790149.9143085,
+          "packets": 17674,
+          "fitness": {
+            "success": 17664.0,
+            "cycles": 17664.0
+          }
+        }
+      },
+      "ts": "2027-01-01T07:55:49Z"
+    },
+    {
+      "to": "keeper",
+      "message": {
+        "mode": "awake",
+        "arm": "treatment",
+        "pair_id": "8ba8dc50d4e5",
+        "field_version": 5898,
+        "task": "domain:language",
+        "proposal": {
+          "task": "domain:language",
+          "reason": "exercise domain",
+          "source": "field",
+          "domain": "language"
+        },
+        "acting_domain": "language",
+        "context": [
+          {
+            "overlap": 30,
+            "count": 8281,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "proposal": {
+                  "task": "domain:language",
+                  "reason": "exercise domain",
+                  "source": "field",
+                  "domain": "language"
+                },
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub",
+                "certified": true
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 8276,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "1a447d2bc3c6648a",
+                "field_version": 4,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 8275,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "c14d90210970f90e",
+                "field_version": 4,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 8274,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "50b5935395fa72b6",
+                "field_version": 4,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 3111,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "bee3719099106027",
+                "field_version": 5130,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 3110,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "0f17706c3b1a01cb",
+                "field_version": 5130,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 3109,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "f6dc3c8700d9a841",
+                "field_version": 5130,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          },
+          {
+            "overlap": 30,
+            "count": 3107,
+            "label": "domain:language",
+            "size": 30,
+            "receipt": {
+              "predicted": "exercise domain",
+              "measured": "witness_and_final",
+              "context": {
+                "task": "domain:language",
+                "arm": "treatment",
+                "certified": true,
+                "packet_id": "d26604b3a37acbb3",
+                "field_version": 5131,
+                "lag": 0,
+                "weight": 1.0,
+                "bias": {
+                  "operator": "Sub",
+                  "examples": "language",
+                  "reason": "domain:language",
+                  "overlap": 0,
+                  "label": "domain:language"
+                },
+                "tool": {
+                  "domain": "language",
+                  "tool": "measure_pattern",
+                  "reason": "domain:language",
+                  "examples": 3,
+                  "source": "domain"
+                },
+                "operator": "Sub"
+              }
+            },
+            "orbit": true
+          }
+        ],
+        "version_space": {
+          "abstain": false,
+          "operator": null,
+          "reason": "no domain"
+        },
+        "bias": {
+          "operator": "Sub",
+          "examples": "language",
+          "reason": "domain:language",
+          "overlap": 0,
+          "label": "domain:language"
+        },
+        "tool": {
+          "domain": "language",
+          "tool": "measure_pattern",
+          "reason": "domain:language",
+          "examples": 3,
+          "source": "domain"
+        },
+        "example_source": "domain",
+        "context_sig": 1216,
+        "operator_order": [
+          "Sub",
+          "Add",
+          "Mult"
+        ],
+        "prior_witnessed": 17652,
+        "sim_history": [
+          {
+            "ts": "2027-01-01T05:01:28Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T05:18:48Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "control",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T05:18:48Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T07:55:17Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "control",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T07:55:18Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T07:55:33Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "control",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T07:55:34Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "treatment",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          },
+          {
+            "ts": "2027-01-01T07:55:49Z",
+            "edit": "packet:domain:language",
+            "predicted": "exercise domain",
+            "measured": "witness_and_final",
+            "context": {
+              "task": "domain:language",
+              "arm": "control",
+              "bias": {
+                "operator": "Sub",
+                "examples": "language",
+                "reason": "domain:language",
+                "overlap": 0,
+                "label": "domain:language"
+              },
+              "tool": {
+                "domain": "language",
+                "tool": "measure_pattern",
+                "reason": "domain:language",
+                "examples": 3,
+                "source": "domain"
+              },
+              "certified": true,
+              "version_space": {
+                "abstain": false,
+                "operator": null,
+                "reason": "no domain"
+              }
+            }
+          }
+        ],
+        "candidate": "(x-y)",
+        "public_correct": true,
+        "witness_supported": true,
+        "final_correct": true,
+        "certified": true,
+        "evaluations": 8,
+        "abstained": false,
+        "telemetry": {
+          "ts": "2027-01-01T07:55:49Z",
+          "uptime": 1798790149.9143085,
+          "packets": 17674,
+          "fitness": {
+            "success": 17664.0,
+            "cycles": 17664.0
+          }
+        },
+        "ts": "2027-01-01T07:55:50Z",
+        "gate": {
+          "pass": true,
+          "reason": "witness_and_final"
+        }
+      },
+      "ts": "2027-01-01T07:55:50Z"
+    },
+    {
+      "to": "keeper",
+      "message": {
+        "ts": "2027-01-01T07:55:50Z",
+        "measurement": {
+          "ts": "2027-01-01T07:55:50Z",
+          "uptime": 1798790150.271833,
+          "packets": 17674,
+          "fitness": {
+            "success": 17665.0,
+            "cycles": 17665.0
+          }
+        }
+      },
+      "ts": "2027-01-01T07:55:50Z"
     },
     {
       "to": "spark",
@@ -1360,17 +1860,43 @@
         "arm": "treatment",
         "status": "consolidated",
         "learner": {
-          "claimed": 2,
+          "claimed": 6,
           "applied": [
             {
-              "packet_id": "7cc48d9ad77e6b41",
+              "packet_id": "0d78816dd10cdac4",
               "task": "domain:language",
               "lag": 0,
               "weight": 1.0
             },
             {
-              "packet_id": "2d34caef6f53dfb1",
-              "task": "world:div_pair",
+              "packet_id": "2914243f8ccfa438",
+              "task": "world:br_len_tag",
+              "lag": 0,
+              "weight": 1.0,
+              "world": true
+            },
+            {
+              "packet_id": "4c93ad772656a2f7",
+              "task": "domain:language",
+              "lag": 0,
+              "weight": 1.0
+            },
+            {
+              "packet_id": "f07333d426d8a8bc",
+              "task": "world:br_num_first",
+              "lag": 0,
+              "weight": 1.0,
+              "world": true
+            },
+            {
+              "packet_id": "5dd04fc1982aecff",
+              "task": "domain:language",
+              "lag": 0,
+              "weight": 1.0
+            },
+            {
+              "packet_id": "4f5e78a5c3e00a9a",
+              "task": "world:br_rep",
               "lag": 0,
               "weight": 1.0,
               "world": true
@@ -1379,13 +1905,13 @@
           "dropped": {},
           "refused": [],
           "recovered": false,
-          "field_version_before": 5897,
-          "field_version_after": 5898,
+          "field_version_before": 5898,
+          "field_version_after": 5899,
           "prior_source": "current",
-          "prior_witnessed": 17652,
-          "world_applied": 1,
-          "world_witnessed": 17075,
-          "variation_applied": 1,
+          "prior_witnessed": 17655,
+          "world_applied": 3,
+          "world_witnessed": 17078,
+          "variation_applied": 3,
           "variation_archive": 48,
           "decay": 0.97,
           "policy": {
@@ -1407,24 +1933,24 @@
         "twin": {
           "estimator": "rloo",
           "groups": 64,
-          "pass_rate": 0.890625,
-          "all_pass_rate": 0.796875,
+          "pass_rate": 0.9140625,
+          "all_pass_rate": 0.84375,
           "all_fail_rate": 0.015625,
-          "informative_rate": 0.1875,
-          "informative_pairs": 12,
-          "mean_treatment_advantage": 0.6666666666666666,
-          "both_certified_pairs_with_cost": 51,
-          "mean_evaluations_saved": 391.01960784313724,
+          "informative_rate": 0.140625,
+          "informative_pairs": 9,
+          "mean_treatment_advantage": 0.5555555555555556,
+          "both_certified_pairs_with_cost": 54,
+          "mean_evaluations_saved": 341.81481481481484,
           "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
         },
         "merged": 0,
         "rules": {
-          "noop": 17674,
-          "majority": 17672,
-          "growth": 17674,
-          "decay": 17672,
-          "stabilize": 17672,
-          "winner": "growth"
+          "noop": 17677,
+          "majority": 17677,
+          "growth": 17677,
+          "decay": 17677,
+          "stabilize": 17677,
+          "winner": "stabilize"
         },
         "rewrite": {
           "status": "no_candidates"
@@ -1433,22 +1959,22 @@
           "applied": false
         },
         "telemetry": {
-          "ts": "2027-01-01T05:20:34Z",
-          "uptime": 1798780834.7009587,
-          "packets": 17673,
+          "ts": "2027-01-01T07:55:50Z",
+          "uptime": 1798790150.271833,
+          "packets": 17674,
           "fitness": {
-            "success": 17662.0,
-            "cycles": 17662.0
+            "success": 17665.0,
+            "cycles": 17665.0
           }
         },
-        "ts": "2027-01-01T05:38:22Z"
+        "ts": "2027-01-01T08:23:32Z"
       },
-      "ts": "2027-01-01T05:38:22Z"
+      "ts": "2027-01-01T08:23:32Z"
     }
   ],
   "recent_sim": [
     {
-      "ts": "2027-01-01T05:01:28Z",
+      "ts": "2027-01-01T07:55:33Z",
       "edit": "packet:domain:language",
       "predicted": "exercise domain",
       "measured": "witness_and_final",
@@ -1478,7 +2004,7 @@
       }
     },
     {
-      "ts": "2027-01-01T05:01:28Z",
+      "ts": "2027-01-01T07:55:34Z",
       "edit": "packet:domain:language",
       "predicted": "exercise domain",
       "measured": "witness_and_final",
@@ -1508,7 +2034,7 @@
       }
     },
     {
-      "ts": "2027-01-01T05:18:48Z",
+      "ts": "2027-01-01T07:55:49Z",
       "edit": "packet:domain:language",
       "predicted": "exercise domain",
       "measured": "witness_and_final",
@@ -1538,7 +2064,7 @@
       }
     },
     {
-      "ts": "2027-01-01T05:18:48Z",
+      "ts": "2027-01-01T07:55:50Z",
       "edit": "packet:domain:language",
       "predicted": "exercise domain",
       "measured": "witness_and_final",
