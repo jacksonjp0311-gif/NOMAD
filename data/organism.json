@@ -1,9 +1,9 @@
 {
   "schema": "nomad.organism.v1",
-  "ts": "2027-01-01T03:10:39Z",
+  "ts": "2027-01-01T03:43:24Z",
   "sense": {
-    "last_pair": "2027-01-01T02:51:24Z",
-    "last_world_pair": "2027-01-01T02:51:24Z",
+    "last_pair": "2027-01-01T03:43:24Z",
+    "last_world_pair": "2027-01-01T03:43:24Z",
     "last_sleep": "2027-01-01T03:10:38Z"
   },
   "think": {
@@ -37,7 +37,7 @@
       "informative_pairs": 21,
       "mean_treatment_advantage": 0.5238095238095238,
       "both_certified_pairs_with_cost": 103,
-      "mean_evaluations_saved": 721.8543689320388,
+      "mean_evaluations_saved": 722.1844660194175,
       "note": "Descriptive only. Uniform pairs carry no contrast and are excluded from the advantage."
     },
     "informative_rate_flag": {
@@ -47,9 +47,9 @@
     }
   },
   "remember": {
-    "queued": 0,
+    "queued": 2,
     "inflight": 0,
-    "certified_queued": 0,
+    "certified_queued": 2,
     "field_version": 5892,
     "genesis_heldout": {
       "field_certified": false,
@@ -217,13 +217,6 @@
   "heartbeat": {
     "recent_events": [
       {
-        "ts": "2026-12-30T04:06:30Z",
-        "kind": "lease_takeover",
-        "previous": "gh-52633322616",
-        "age_min": 12.8948091,
-        "holder_status": "completed"
-      },
-      {
         "ts": "2026-12-30T11:27:58Z",
         "kind": "lease_takeover",
         "previous": "gh-52695731749",
@@ -285,15 +278,22 @@
         "previous": "gh-53027407431",
         "age_min": 13.83069025,
         "holder_status": "completed"
+      },
+      {
+        "ts": "2027-01-01T03:07:58Z",
+        "kind": "lease_takeover",
+        "previous": "gh-53045866051",
+        "age_min": 49.266888916666666,
+        "holder_status": "completed"
       }
     ],
     "body_lease": {
-      "host": "gh-53045866051",
-      "heartbeat": "2027-01-01T02:18:42Z",
-      "age_min": 51.96000836666666,
+      "host": "gh-53063428629",
+      "heartbeat": "2027-01-01T03:07:58Z",
+      "age_min": 35.43985061666667,
       "alive": false,
-      "cycles": 9,
-      "cycles_per_hour": 5.4,
+      "cycles": 0,
+      "cycles_per_hour": null,
       "released": false
     }
   },
