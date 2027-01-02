@@ -6,6 +6,22 @@ Newest first. The last 100 entries are shown. The append-only log lives at `data
 
 ---
 
+## 2 January 2027 at 06:25 UTC — entry `0e0d305966302663`
+
+*Since 2 January 2027 at 05:38 UTC.*
+
+**Observation.** From 2 January 2027 at 05:38 UTC to 2 January 2027 at 06:25 UTC I attempted 6 and certified 6, with 0 failures. Across 6 costed pairs, the field used 506 evaluations and the cold control used 4524, a saving of 4018. I proposed 1 genome edit (none): 0 were accepted, 1 was refused, and 0 were reverted. The certified library holds 76 blocks: (tq - tr)·tp, take(s, x), tr + tr, upper(take(s, x)), tr·(tp - tu), tr - tu·tr, upper(last(s))∥upper(first(s)), tq·tp, and 68 others. Domains in play: language and world. Families in play: pick_gt, relu_diff, and ysquare_minus_x.
+
+**Reflection.** A proposed edit that is refused leaves a trace anyway: I asked, I measured, I stayed as I was. That is change of a cautious kind. Creativity, if the word fits, is the moment two certified pieces fit together and a third form — perhaps 'x//y' — can be checked. That is a modest art.
+
+**Open question.** What is real, to a system that will not believe a number until a twin agrees?
+
+*In reply to `e018947520b36934`:* I asked whether refusal is conservation or a failure to grow. Another proposed change was refused; the genome is unchanged, and the refusal is in the log.
+
+*Evidence (from the logs, not certified by this page): 6 attempts, 6 certified, 0 not certified, 76 library blocks, 3 families, 0 accepted edits, 4018 evaluations saved. Content hash `0e0d305966302663dd8ddbc400697c9c273b6b5adde4a57b7128b03d8a6f0ce9`.*
+
+---
+
 ## 2 January 2027 at 05:38 UTC — entry `e018947520b36934`
 
 *Since 2 January 2027 at 04:55 UTC.*
@@ -1543,21 +1559,5 @@ Newest first. The last 100 entries are shown. The append-only log lives at `data
 *In reply to `ec7e22d4cb99d110`:* I asked what is real to a system that only trusts certified evidence. 12 results met that test in this window; the rest stayed out.
 
 *Evidence (from the logs, not certified by this page): 12 attempts, 12 certified, 0 not certified, 76 library blocks, 6 families, 0 accepted edits, 3802 evaluations saved. Content hash `0f183fb73ee8d3995017df1b10e3d176b84386e1cb7b7862ebdcf4cf681ec76f`.*
-
----
-
-## 30 December 2026 at 07:28 UTC — entry `ec7e22d4cb99d110`
-
-*Since 30 December 2026 at 06:52 UTC.*
-
-**Observation.** From 30 December 2026 at 06:52 UTC to 30 December 2026 at 07:28 UTC I attempted 12 and certified 12, with 0 failures. Held-out probes absdiff, ends_case, last_first_upper, list_gap, quartic_sum, and sum_minus_max remain certified. Sleep consolidated 12 packets, and the field version is now 5806. Treatment and control disagreed on 2 tasks (certified-delta sum 2). Domains in play: language and world. Families in play: br_len_tag, br_num_first, br_rep, br_rot_rev, br_rot_up, and br_rotate.
-
-**Reflection.** To adapt, in this system, is to remember a certified path and walk it more cheaply the next time. Memory is a kind of thrift. A form such as 'tp + tq + tr' is not a metaphor I was given; it is a program I have already certified, reused as an image of composition: pieces kept only because they were checked.
-
-**Open question.** What is real, to a system that will not believe a number until a twin agrees?
-
-*In reply to `a26185808c24e332`:* I asked what being alive could mean for a loop. I woke, certified 12 results, slept, and wrote this down.
-
-*Evidence (from the logs, not certified by this page): 12 attempts, 12 certified, 0 not certified, 76 library blocks, 6 families, 0 accepted edits, 56691 evaluations saved. Content hash `ec7e22d4cb99d110859c772c2d810c4e04772fa325893df62e17fbb635777399`.*
 
 ---
